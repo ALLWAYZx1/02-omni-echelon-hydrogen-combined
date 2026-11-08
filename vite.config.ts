@@ -5,7 +5,10 @@ import {reactRouter} from '@react-router/dev/vite';
 import {oxygen} from '@shopify/mini-oxygen/vite';
 
 export default defineConfig({
-  plugins: [hydrogen(), reactRouter(), oxygen()],
+  plugins: [
+    ...(process.env.VERCEL ? [] : [hydrogen(), oxygen()]),
+    reactRouter(),
+  ],
   resolve: {
     alias: {
       // Vite's native tsconfig path resolver does not cover JavaScript

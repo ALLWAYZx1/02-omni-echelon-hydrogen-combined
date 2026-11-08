@@ -1,4 +1,5 @@
 import {useEffect} from 'react';
+import {SpeedInsights} from '@vercel/speed-insights/react';
 import {Links, Meta, Outlet, Scripts, ScrollRestoration} from 'react-router';
 import {useNonce} from '@shopify/hydrogen';
 import resetStyles from '~/styles/reset.css?url';
@@ -80,6 +81,7 @@ export function Layout({children}: {children?: React.ReactNode}) {
       <body>
         {children}
         <Analytics />
+        <SpeedInsights />
         <ScrollRestoration nonce={nonce} />
         <Scripts nonce={nonce} />
       </body>
