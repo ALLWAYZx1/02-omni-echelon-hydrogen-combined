@@ -1,1 +1,13 @@
-aW1wb3J0IHR5cGUge0NvbmZpZ30gZnJvbSAnQHJlYWN0LXJvdXRlci9kZXYvY29uZmlnJzsKaW1wb3J0IHtoeWRyb2dlblByZXNldH0gZnJvbSAnQHNob3BpZnkvaHlkcm9nZW4vcmVhY3Qtcm91dGVyLXByZXNldCc7CgovKioKICogUmVhY3QgUm91dGVyIDcuOS54IENvbmZpZ3VyYXRpb24gZm9yIEh5ZHJvZ2VuCiAqCiAqIFNhbWUgSHlkcm9nZW4gcHJlc2V0IGFzIHRoZSBPeHlnZW4gbGluZSAoaXQgb25seSBzZXRzIGFwcCBkaXJlY3RvcnksCiAqIFNTUiwgYW5kIGZ1dHVyZSBmbGFncyDigJQgdGhlIE94eWdlbiB3b3JrZXIgb3V0cHV0IGNvbWVzIGZyb20gdGhlCiAqIG1pbmktb3h5Z2VuIFZpdGUgcGx1Z2luLCB3aGljaCB0aGlzIGJyYW5jaCBkb2VzIG5vdCBsb2FkKS4KICovCmV4cG9ydCBkZWZhdWx0IHsKICBwcmVzZXRzOiBbaHlkcm9nZW5QcmVzZXQoKV0sCn0gc2F0aXNmaWVzIENvbmZpZzsK
+import type {Config} from '@react-router/dev/config';
+import {hydrogenPreset} from '@shopify/hydrogen/react-router-preset';
+
+/**
+ * React Router 7.9.x Configuration for Hydrogen
+ *
+ * Same Hydrogen preset as the Oxygen line (it only sets app directory,
+ * SSR, and future flags — the Oxygen worker output comes from the
+ * mini-oxygen Vite plugin, which this branch does not load).
+ */
+export default {
+  presets: [hydrogenPreset()],
+} satisfies Config;
