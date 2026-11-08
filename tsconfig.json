@@ -1,1 +1,23 @@
-ewogICJjb21waWxlck9wdGlvbnMiOiB7CiAgICAiYWxsb3dTeW50aGV0aWNEZWZhdWx0SW1wb3J0cyI6IHRydWUsCiAgICAiYmFzZVVybCI6ICIuIiwKICAgICJlc01vZHVsZUludGVyb3AiOiB0cnVlLAogICAgImZvcmNlQ29uc2lzdGVudENhc2luZ0luRmlsZU5hbWVzIjogdHJ1ZSwKICAgICJpc29sYXRlZE1vZHVsZXMiOiB0cnVlLAogICAgImpzeCI6ICJyZWFjdC1qc3giLAogICAgImxpYiI6IFsiRE9NIiwgIkRPTS5JdGVyYWJsZSIsICJFUzIwMjIiXSwKICAgICJtb2R1bGUiOiAiRVNOZXh0IiwKICAgICJtb2R1bGVSZXNvbHV0aW9uIjogIkJ1bmRsZXIiLAogICAgIm5vRW1pdCI6IHRydWUsCiAgICAicGF0aHMiOiB7In4vKiI6IFsiLi9hcHAvKiJdfSwKICAgICJyZXNvbHZlSnNvbk1vZHVsZSI6IHRydWUsCiAgICAicm9vdERpcnMiOiBbIi4iLCAiLi8ucmVhY3Qtcm91dGVyL3R5cGVzIl0sCiAgICAic2tpcExpYkNoZWNrIjogdHJ1ZSwKICAgICJzdHJpY3QiOiB0cnVlLAogICAgInRhcmdldCI6ICJFUzIwMjIiLAogICAgInR5cGVzIjogWyJAc2hvcGlmeS9veHlnZW4td29ya2Vycy10eXBlcyIsICJ2aXRlL2NsaWVudCJdCiAgfSwKICAiaW5jbHVkZSI6IFsiKiovKi50cyIsICIqKi8qLnRzeCIsICIucmVhY3Qtcm91dGVyL3R5cGVzLyoqLyoiXSwKICAiZXhjbHVkZSI6IFsibm9kZV9tb2R1bGVzIiwgImRpc3QiLCAiYnVpbGQiXQp9Cg==
+{
+  "compilerOptions": {
+    "allowSyntheticDefaultImports": true,
+    "baseUrl": ".",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "lib": ["DOM", "DOM.Iterable", "ES2022"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "noEmit": true,
+    "paths": {"~/*": ["./app/*"]},
+    "resolveJsonModule": true,
+    "rootDirs": [".", "./.react-router/types"],
+    "skipLibCheck": true,
+    "strict": true,
+    "target": "ES2022",
+    "types": ["@shopify/oxygen-workers-types", "vite/client"]
+  },
+  "include": ["**/*.ts", "**/*.tsx", ".react-router/types/**/*"],
+  "exclude": ["node_modules", "dist", "build"]
+}
