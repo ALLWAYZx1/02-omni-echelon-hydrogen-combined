@@ -1,1 +1,36 @@
-ewogICJuYW1lIjogIm9tbmktZWNoZWxvbi1oeWRyb2dlbiIsCiAgInByaXZhdGUiOiB0cnVlLAogICJzaWRlRWZmZWN0cyI6IGZhbHNlLAogICJ2ZXJzaW9uIjogIjAuMS4wIiwKICAidHlwZSI6ICJtb2R1bGUiLAogICJzY3JpcHRzIjogewogICAgImJ1aWxkIjogInJlYWN0LXJvdXRlciBidWlsZCIsCiAgICAiZGV2IjogInJlYWN0LXJvdXRlciBkZXYgLS1wb3J0IDMxMDEiLAogICAgInByZXZpZXciOiAicmVhY3Qtcm91dGVyIGJ1aWxkICYmIHZpdGUgcHJldmlldyAtLXBvcnQgMzEwMSIsCiAgICAidHlwZWNoZWNrIjogInJlYWN0LXJvdXRlciB0eXBlZ2VuICYmIHRzYyAtLW5vRW1pdCIKICB9LAogICJkZXBlbmRlbmNpZXMiOiB7CiAgICAiQHNob3BpZnkvaHlkcm9nZW4iOiAifjIwMjYuNC4wIiwKICAgICJpc2JvdCI6ICJeNS4xLjIyIiwKICAgICJyZWFjdCI6ICIxOC4zLjEiLAogICAgInJlYWN0LWRvbSI6ICIxOC4zLjEiLAogICAgInJlYWN0LXJvdXRlciI6ICI3LjE4LjUiLAogICAgInJlYWN0LXJvdXRlci1kb20iOiAiNy4xOC41IgogIH0sCiAgImRldkRlcGVuZGVuY2llcyI6IHsKICAgICJAcmVhY3Qtcm91dGVyL2RldiI6ICJeNy4xOC41IiwKICAgICJAcmVhY3Qtcm91dGVyL2ZzLXJvdXRlcyI6ICJeNy4xOC41IiwKICAgICJAcmVhY3Qtcm91dGVyL25vZGUiOiAiXjcuMTguNSIsCiAgICAiQHNob3BpZnkvbWluaS1veHlnZW4iOiAiXjQuMi4zIiwKICAgICJAc2hvcGlmeS9veHlnZW4td29ya2Vycy10eXBlcyI6ICJeNC4xLjYiLAogICAgIkB0eXBlcy9ub2RlIjogIl4yNC4xOS4yIiwKICAgICJAdHlwZXMvcmVhY3QiOiAiXjE4LjMuMjgiLAogICAgIkB0eXBlcy9yZWFjdC1kb20iOiAiXjE4LjMuNyIsCiAgICAidHlwZXNjcmlwdCI6ICJeNS45LjIiLAogICAgInZpdGUiOiAiXjcuMS45IgogIH0sCiAgImVuZ2luZXMiOiB7CiAgICAibm9kZSI6ICJeMjIgfHwgXjI0IgogIH0KfQo=
+{
+  "name": "omni-echelon-hydrogen",
+  "private": true,
+  "sideEffects": false,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "react-router build",
+    "dev": "react-router dev --port 3101",
+    "preview": "react-router build && vite preview --port 3101",
+    "typecheck": "react-router typegen && tsc --noEmit"
+  },
+  "dependencies": {
+    "@shopify/hydrogen": "~2026.4.0",
+    "isbot": "^5.1.22",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router": "7.18.5",
+    "react-router-dom": "7.18.5"
+  },
+  "devDependencies": {
+    "@react-router/dev": "^7.18.5",
+    "@react-router/fs-routes": "^7.18.5",
+    "@react-router/node": "^7.18.5",
+    "@shopify/mini-oxygen": "^4.2.3",
+    "@shopify/oxygen-workers-types": "^4.1.6",
+    "@types/node": "^24.19.2",
+    "@types/react": "^18.3.28",
+    "@types/react-dom": "^18.3.7",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.9"
+  },
+  "engines": {
+    "node": "^22 || ^24"
+  }
+}
