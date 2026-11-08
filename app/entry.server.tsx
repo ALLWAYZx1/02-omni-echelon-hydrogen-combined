@@ -1,1 +1,65 @@
-aW1wb3J0IHR5cGUge0VudHJ5Q29udGV4dH0gZnJvbSAncmVhY3Qtcm91dGVyJzsKaW1wb3J0IHtTZXJ2ZXJSb3V0ZXJ9IGZyb20gJ3JlYWN0LXJvdXRlcic7CmltcG9ydCB7aXNib3R9IGZyb20gJ2lzYm90JzsKaW1wb3J0IHtyZW5kZXJUb1JlYWRhYmxlU3RyZWFtfSBmcm9tICdyZWFjdC1kb20vc2VydmVyJzsKaW1wb3J0IHtjcmVhdGVDb250ZW50U2VjdXJpdHlQb2xpY3l9IGZyb20gJ0BzaG9waWZ5L2h5ZHJvZ2VuJzsKCmV4cG9ydCBkZWZhdWx0IGFzeW5jIGZ1bmN0aW9uIGhhbmRsZVJlcXVlc3QoCiAgcmVxdWVzdDogUmVxdWVzdCwKICByZXNwb25zZVN0YXR1c0NvZGU6IG51bWJlciwKICByZXNwb25zZUhlYWRlcnM6IEhlYWRlcnMsCiAgcmVhY3RSb3V0ZXJDb250ZXh0OiBFbnRyeUNvbnRleHQsCiAgX2NvbnRleHQ6IHVua25vd24sCikgewogIC8vIEtlZXAgdGhlIEh5ZHJvZ2VuIGJhc2VsaW5lIHNvdXJjZXMgYW5kIGV4cGxpY2l0bHkgYWxsb3cgdGhlIE9FUyBlbWJlZHMgKyBHQTQuCiAgLy8gQ3VzdG9tIGRpcmVjdGl2ZSBhcnJheXMgcmVwbGFjZSBkZWZhdWx0czsgcmVxdWlyZWQgYmFzZWxpbmUgb3JpZ2lucyBhcmUgcmVzdGF0ZWQuCiAgY29uc3Qge25vbmNlLCBoZWFkZXIsIE5vbmNlUHJvdmlkZXJ9ID0gY3JlYXRlQ29udGVudFNlY3VyaXR5UG9saWN5KHsKICAgIHNjcmlwdFNyYzogWyInc2VsZiciLCAnaHR0cHM6Ly9jZG4uc2hvcGlmeS5jb20nLCAnaHR0cHM6Ly93d3cuZ29vZ2xldGFnbWFuYWdlci5jb20nXSwKICAgIGNvbm5lY3RTcmM6IFsKICAgICAgIidzZWxmJyIsCiAgICAgICdodHRwczovL2Nkbi5zaG9waWZ5LmNvbScsCiAgICAgICdodHRwczovL21vbm9yYWlsLWVkZ2Uuc2hvcGlmeXN2Yy5jb20nLAogICAgICAnaHR0cHM6Ly93d3cuZ29vZ2xlLWFuYWx5dGljcy5jb20nLAogICAgICAnaHR0cHM6Ly9yZWdpb24xLmdvb2dsZS1hbmFseXRpY3MuY29tJywKICAgICAgJ2h0dHBzOi8vYW5hbHl0aWNzLmdvb2dsZS5jb20nLAogICAgICAnaHR0cHM6Ly9zdGF0cy5nLmRvdWJsZWNsaWNrLm5ldCcsCiAgICAgICdodHRwczovL3d3dy5nb29nbGUuY29tJywKICAgICAgJ2h0dHBzOi8vd3d3Lmdvb2dsZWFkc2VydmljZXMuY29tJywKICAgICAgJ2h0dHBzOi8vYWQuZG91YmxlY2xpY2submV0JywKICAgIF0sCiAgICBpbWdTcmM6IFsKICAgICAgIidzZWxmJyIsICdkYXRhOicsICdibG9iOicsICdodHRwczovL2Nkbi5zaG9waWZ5LmNvbScsCiAgICAgICdodHRwczovL2kuc2Nkbi5jbycsICdodHRwczovLyouc2Nkbi5jbycsICdodHRwczovLyouc25kY2RuLmNvbScsCiAgICAgICdodHRwczovLyoueXRpbWcuY29tJywgJ2h0dHBzOi8vd3d3Lmdvb2dsZXRhZ21hbmFnZXIuY29tJywgJ2h0dHBzOi8vd3d3Lmdvb2dsZS5jb20nLAogICAgICAnaHR0cHM6Ly93d3cuZ29vZ2xlYWRzZXJ2aWNlcy5jb20nLCAnaHR0cHM6Ly9hZC5kb3VibGVjbGljay5uZXQnLAogICAgXSwKICAgIGZyYW1lU3JjOiBbCiAgICAgICInc2VsZiciLAogICAgICAnaHR0cHM6Ly9lbWJlZC5tdXNpYy5hcHBsZS5jb20nLAogICAgICAnaHR0cHM6Ly9vcGVuLnNwb3RpZnkuY29tJywKICAgICAgJ2h0dHBzOi8vdy5zb3VuZGNsb3VkLmNvbScsCiAgICAgICdodHRwczovL3d3dy55b3V0dWJlLmNvbScsCiAgICAgICdodHRwczovL3d3dy55b3V0dWJlLW5vY29va2llLmNvbScsCiAgICBdLAogIH0pOwoKICBjb25zdCBib2R5ID0gYXdhaXQgcmVuZGVyVG9SZWFkYWJsZVN0cmVhbSgKICAgIDxOb25jZVByb3ZpZGVyPgogICAgICA8U2VydmVyUm91dGVyIGNvbnRleHQ9e3JlYWN0Um91dGVyQ29udGV4dH0gdXJsPXtyZXF1ZXN0LnVybH0gbm9uY2U9e25vbmNlfSAvPgogICAgPC9Ob25jZVByb3ZpZGVyPiwKICAgIHsKICAgICAgbm9uY2UsCiAgICAgIHNpZ25hbDogcmVxdWVzdC5zaWduYWwsCiAgICAgIG9uRXJyb3IoZXJyb3I6IHVua25vd24pIHsKICAgICAgICByZXNwb25zZVN0YXR1c0NvZGUgPSA1MDA7CiAgICAgICAgY29uc29sZS5lcnJvcihlcnJvcik7CiAgICAgIH0sCiAgICB9LAogICk7CgogIGNvbnN0IHVzZXJBZ2VudCA9IHJlcXVlc3QuaGVhZGVycy5nZXQoJ3VzZXItYWdlbnQnKTsKICBpZiAodXNlckFnZW50ICYmIGlzYm90KHVzZXJBZ2VudCkpIGF3YWl0IGJvZHkuYWxsUmVhZHk7CiAgcmVzcG9uc2VIZWFkZXJzLnNldCgnQ29udGVudC1UeXBlJywgJ3RleHQvaHRtbCcpOwogIHJlc3BvbnNlSGVhZGVycy5zZXQoJ0NvbnRlbnQtU2VjdXJpdHktUG9saWN5JywgaGVhZGVyKTsKICByZXR1cm4gbmV3IFJlc3BvbnNlKGJvZHksIHtoZWFkZXJzOiByZXNwb25zZUhlYWRlcnMsIHN0YXR1czogcmVzcG9uc2VTdGF0dXNDb2RlfSk7Cn0K
+import type {EntryContext} from 'react-router';
+import {ServerRouter} from 'react-router';
+import {isbot} from 'isbot';
+import {renderToReadableStream} from 'react-dom/server';
+import {createContentSecurityPolicy} from '@shopify/hydrogen';
+
+export default async function handleRequest(
+  request: Request,
+  responseStatusCode: number,
+  responseHeaders: Headers,
+  reactRouterContext: EntryContext,
+  _context: unknown,
+) {
+  // Keep the Hydrogen baseline sources and explicitly allow the OES embeds + GA4.
+  // Custom directive arrays replace defaults; required baseline origins are restated.
+  const {nonce, header, NonceProvider} = createContentSecurityPolicy({
+    scriptSrc: ["'self'", 'https://cdn.shopify.com', 'https://www.googletagmanager.com'],
+    connectSrc: [
+      "'self'",
+      'https://cdn.shopify.com',
+      'https://monorail-edge.shopifysvc.com',
+      'https://www.google-analytics.com',
+      'https://region1.google-analytics.com',
+      'https://analytics.google.com',
+      'https://stats.g.doubleclick.net',
+      'https://www.google.com',
+      'https://www.googleadservices.com',
+      'https://ad.doubleclick.net',
+    ],
+    imgSrc: [
+      "'self'", 'data:', 'blob:', 'https://cdn.shopify.com',
+      'https://i.scdn.co', 'https://*.scdn.co', 'https://*.sndcdn.com',
+      'https://*.ytimg.com', 'https://www.googletagmanager.com', 'https://www.google.com',
+      'https://www.googleadservices.com', 'https://ad.doubleclick.net',
+    ],
+    frameSrc: [
+      "'self'",
+      'https://embed.music.apple.com',
+      'https://open.spotify.com',
+      'https://w.soundcloud.com',
+      'https://www.youtube.com',
+      'https://www.youtube-nocookie.com',
+    ],
+  });
+
+  const body = await renderToReadableStream(
+    <NonceProvider>
+      <ServerRouter context={reactRouterContext} url={request.url} nonce={nonce} />
+    </NonceProvider>,
+    {
+      nonce,
+      signal: request.signal,
+      onError(error: unknown) {
+        responseStatusCode = 500;
+        console.error(error);
+      },
+    },
+  );
+
+  const userAgent = request.headers.get('user-agent');
+  if (userAgent && isbot(userAgent)) await body.allReady;
+  responseHeaders.set('Content-Type', 'text/html');
+  responseHeaders.set('Content-Security-Policy', header);
+  return new Response(body, {headers: responseHeaders, status: responseStatusCode});
+}

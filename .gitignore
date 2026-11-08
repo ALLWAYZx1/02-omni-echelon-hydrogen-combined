@@ -1,1 +1,13 @@
-bm9kZV9tb2R1bGVzCi8uY2FjaGUKL2J1aWxkCi9kaXN0Ci9wdWJsaWMvYnVpbGQKLy5tZgouZW52Ci5lbnYuKgohLmVudi5leGFtcGxlCi5zaG9waWZ5Ci5yZWFjdC1yb3V0ZXIKLkRTX1N0b3JlCioudHNidWlsZGluZm8K
+node_modules
+/.cache
+/build
+/dist
+/public/build
+/.mf
+.env
+.env.*
+!.env.example
+.shopify
+.react-router
+.DS_Store
+*.tsbuildinfo

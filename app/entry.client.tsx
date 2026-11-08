@@ -1,1 +1,21 @@
-aW1wb3J0IHtIeWRyYXRlZFJvdXRlcn0gZnJvbSAncmVhY3Qtcm91dGVyL2RvbSc7CmltcG9ydCB7c3RhcnRUcmFuc2l0aW9uLCBTdHJpY3RNb2RlfSBmcm9tICdyZWFjdCc7CmltcG9ydCB7aHlkcmF0ZVJvb3R9IGZyb20gJ3JlYWN0LWRvbS9jbGllbnQnOwppbXBvcnQge05vbmNlUHJvdmlkZXJ9IGZyb20gJ0BzaG9waWZ5L2h5ZHJvZ2VuJzsKCmlmICghd2luZG93LmxvY2F0aW9uLm9yaWdpbi5pbmNsdWRlcygnd2ViY2FjaGUuZ29vZ2xldXNlcmNvbnRlbnQuY29tJykpIHsKICBzdGFydFRyYW5zaXRpb24oKCkgPT4gewogICAgLy8gRXh0cmFjdCBub25jZSBmcm9tIGV4aXN0aW5nIHNjcmlwdCB0YWdzCiAgICBjb25zdCBleGlzdGluZ05vbmNlID0KICAgICAgZG9jdW1lbnQucXVlcnlTZWxlY3RvcjxIVE1MU2NyaXB0RWxlbWVudD4oJ3NjcmlwdFtub25jZV0nKT8ubm9uY2U7CgogICAgaHlkcmF0ZVJvb3QoCiAgICAgIGRvY3VtZW50LAogICAgICA8U3RyaWN0TW9kZT4KICAgICAgICA8Tm9uY2VQcm92aWRlciB2YWx1ZT17ZXhpc3RpbmdOb25jZX0+CiAgICAgICAgICA8SHlkcmF0ZWRSb3V0ZXIgLz4KICAgICAgICA8L05vbmNlUHJvdmlkZXI+CiAgICAgIDwvU3RyaWN0TW9kZT4sCiAgICApOwogIH0pOwp9Cg==
+import {HydratedRouter} from 'react-router/dom';
+import {startTransition, StrictMode} from 'react';
+import {hydrateRoot} from 'react-dom/client';
+import {NonceProvider} from '@shopify/hydrogen';
+
+if (!window.location.origin.includes('webcache.googleusercontent.com')) {
+  startTransition(() => {
+    // Extract nonce from existing script tags
+    const existingNonce =
+      document.querySelector<HTMLScriptElement>('script[nonce]')?.nonce;
+
+    hydrateRoot(
+      document,
+      <StrictMode>
+        <NonceProvider value={existingNonce}>
+          <HydratedRouter />
+        </NonceProvider>
+      </StrictMode>,
+    );
+  });
+}
