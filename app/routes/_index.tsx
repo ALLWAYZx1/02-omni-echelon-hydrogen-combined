@@ -11,6 +11,19 @@ const TRACKS = [
   'PREPARE FOR LANDING',
 ];
 
+const albumStructuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'MusicAlbum',
+  name: 'Emotions in Motion',
+  url: 'https://embed.music.apple.com/us/album/emotions-in-motion/1895465650',
+  byArtist: {'@id': 'https://omniechelonsounds.com/#musicgroup'},
+  track: TRACKS.map((track, index) => ({
+    '@type': 'MusicRecording',
+    name: track,
+    position: index + 1,
+  })),
+};
+
 const TICKER_TRACKS = [
   ...TRACKS.map((track) => ({track, key: 'first-' + track})),
   ...TRACKS.map((track) => ({track, key: 'repeat-' + track})),
@@ -49,6 +62,7 @@ export const meta: Route.MetaFunction = () => [
 export default function OmniEchelonSounds() {
   return (
     <div className="oes-shell">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(albumStructuredData).replace(/</g, '\\u003c')}} />
       <div className="oes-stars" aria-hidden="true" />
       <div className="oes-glow oes-glow-top" aria-hidden="true" />
       <div className="oes-glow oes-glow-bottom" aria-hidden="true" />
