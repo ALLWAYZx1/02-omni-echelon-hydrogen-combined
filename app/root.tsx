@@ -1,1 +1,92 @@
-aW1wb3J0IHt1c2VFZmZlY3R9IGZyb20gJ3JlYWN0JzsKaW1wb3J0IHtMaW5rcywgTWV0YSwgT3V0bGV0LCBTY3JpcHRzLCBTY3JvbGxSZXN0b3JhdGlvbn0gZnJvbSAncmVhY3Qtcm91dGVyJzsKaW1wb3J0IHt1c2VOb25jZX0gZnJvbSAnQHNob3BpZnkvaHlkcm9nZW4nOwppbXBvcnQgcmVzZXRTdHlsZXMgZnJvbSAnfi9zdHlsZXMvcmVzZXQuY3NzP3VybCc7CmltcG9ydCBvZXNTdHlsZXMgZnJvbSAnfi9zdHlsZXMvb2VzLmNzcz91cmwnOwoKY29uc3QgaWRlbnRpdHkgPSBbCiAgewogICAgJ0Bjb250ZXh0JzogJ2h0dHBzOi8vc2NoZW1hLm9yZycsCiAgICAnQHR5cGUnOiAnT3JnYW5pemF0aW9uJywKICAgICdAaWQnOiAnaHR0cHM6Ly9vbW5pZWNoZWxvbnNvdW5kcy5jb20vI29yZ2FuaXphdGlvbicsCiAgICBuYW1lOiAnT21uaSBFY2hlbG9uIFNvdW5kcycsCiAgICB1cmw6ICdodHRwczovL29tbmllY2hlbG9uc291bmRzLmNvbS8nLAogICAgbG9nbzogJ2h0dHBzOi8vb21uaWVjaGVsb25zb3VuZHMuY29tL2xvZ28ucG5nJywKICAgIGVtYWlsOiAnbGFiZWxAb21uaWVjaGVsb25zb3VuZHMuY29tJywKICAgIHNhbWVBczogWwogICAgICAnaHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9hbGx3YXl6aW50aGVtaXh4JywKICAgICAgJ2h0dHBzOi8vc291bmRjbG91ZC5jb20vYWxsd2F5emludGhlbWl4eCcsCiAgICAgICdodHRwczovL3d3dy55b3V0dWJlLmNvbS9AQUxMV0FZWldPUkxEJywKICAgICAgJ2h0dHBzOi8vb3Blbi5zcG90aWZ5LmNvbS9hcnRpc3QvN2x1OENLMWdRenRGdjNybEIwaHFzYicsCiAgICBdLAogIH0sCiAgewogICAgJ0Bjb250ZXh0JzogJ2h0dHBzOi8vc2NoZW1hLm9yZycsCiAgICAnQHR5cGUnOiAnV2ViU2l0ZScsCiAgICAnQGlkJzogJ2h0dHBzOi8vb21uaWVjaGVsb25zb3VuZHMuY29tLyN3ZWJzaXRlJywKICAgIG5hbWU6ICdPbW5pIEVjaGVsb24gU291bmRzJywKICAgIHVybDogJ2h0dHBzOi8vb21uaWVjaGVsb25zb3VuZHMuY29tLycsCiAgICBwdWJsaXNoZXI6IHsnQGlkJzogJ2h0dHBzOi8vb21uaWVjaGVsb25zb3VuZHMuY29tLyNvcmdhbml6YXRpb24nfSwKICAgIGluTGFuZ3VhZ2U6ICdlbi1VUycsCiAgfSwKXTsKCmZ1bmN0aW9uIEFuYWx5dGljcygpIHsKICB1c2VFZmZlY3QoKCkgPT4gewogICAgY29uc3QgYW5hbHl0aWNzV2luZG93ID0gd2luZG93IGFzIFdpbmRvdyAmIHsKICAgICAgZGF0YUxheWVyPzogdW5rbm93bltdOwogICAgICBndGFnPzogKC4uLmFyZ3M6IHVua25vd25bXSkgPT4gdm9pZDsKICAgIH07CiAgICBhbmFseXRpY3NXaW5kb3cuZGF0YUxheWVyID0gYW5hbHl0aWNzV2luZG93LmRhdGFMYXllciB8fCBbXTsKICAgIGFuYWx5dGljc1dpbmRvdy5ndGFnID0gKC4uLmFyZ3M6IHVua25vd25bXSkgPT4gewogICAgICBhbmFseXRpY3NXaW5kb3cuZGF0YUxheWVyPy5wdXNoKGFyZ3MpOwogICAgfTsKICAgIGFuYWx5dGljc1dpbmRvdy5ndGFnKCdqcycsIG5ldyBEYXRlKCkpOwogICAgYW5hbHl0aWNzV2luZG93Lmd0YWcoJ2NvbmZpZycsICdHLVA1VFFNVFpaVFYnKTsKCiAgICBjb25zdCBzY3JpcHQgPSBkb2N1bWVudC5jcmVhdGVFbGVtZW50KCdzY3JpcHQnKTsKICAgIHNjcmlwdC5hc3luYyA9IHRydWU7CiAgICBzY3JpcHQuc3JjID0gJ2h0dHBzOi8vd3d3Lmdvb2dsZXRhZ21hbmFnZXIuY29tL2d0YWcvanM/aWQ9Ry1QNVRRTVRaWlRWJzsKICAgIGRvY3VtZW50LmhlYWQuYXBwZW5kQ2hpbGQoc2NyaXB0KTsKICAgIHJldHVybiAoKSA9PiBzY3JpcHQucmVtb3ZlKCk7CiAgfSwgW10pOwogIHJldHVybiBudWxsOwp9CgpleHBvcnQgZnVuY3Rpb24gbGlua3MoKSB7CiAgcmV0dXJuIFsKICAgIHtyZWw6ICdwcmVjb25uZWN0JywgaHJlZjogJ2h0dHBzOi8vY2RuLnNob3BpZnkuY29tJ30sCiAgICB7cmVsOiAncHJlY29ubmVjdCcsIGhyZWY6ICdodHRwczovL29wZW4uc3BvdGlmeS5jb20nfSwKICAgIHtyZWw6ICdwcmVjb25uZWN0JywgaHJlZjogJ2h0dHBzOi8vZW1iZWQubXVzaWMuYXBwbGUuY29tJ30sCiAgICB7cmVsOiAncHJlY29ubmVjdCcsIGhyZWY6ICdodHRwczovL3cuc291bmRjbG91ZC5jb20nfSwKICAgIHtyZWw6ICdpY29uJywgdHlwZTogJ2ltYWdlL3BuZycsIGhyZWY6ICcvbG9nby5wbmcnfSwKICBdOwp9CgpleHBvcnQgZnVuY3Rpb24gTGF5b3V0KHtjaGlsZHJlbn06IHtjaGlsZHJlbj86IFJlYWN0LlJlYWN0Tm9kZX0pIHsKICBjb25zdCBub25jZSA9IHVzZU5vbmNlKCk7CiAgcmV0dXJuICgKICAgIDxodG1sIGxhbmc9ImVuIj4KICAgICAgPGhlYWQ+CiAgICAgICAgPG1ldGEgY2hhclNldD0idXRmLTgiIC8+CiAgICAgICAgPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCwgaW5pdGlhbC1zY2FsZT0xIiAvPgogICAgICAgIDxtZXRhIG5hbWU9InRoZW1lLWNvbG9yIiBjb250ZW50PSIjMDUwNTA1IiAvPgogICAgICAgIDxsaW5rIHJlbD0ic3R5bGVzaGVldCIgaHJlZj17cmVzZXRTdHlsZXN9IC8+CiAgICAgICAgPGxpbmsgcmVsPSJzdHlsZXNoZWV0IiBocmVmPXtvZXNTdHlsZXN9IC8+CiAgICAgICAgPE1ldGEgLz4KICAgICAgICA8TGlua3MgLz4KICAgICAgICA8c2NyaXB0IHR5cGU9ImFwcGxpY2F0aW9uL2xkK2pzb24iIG5vbmNlPXtub25jZX0gZGFuZ2Vyb3VzbHlTZXRJbm5lckhUTUw9e3tfX2h0bWw6IEpTT04uc3RyaW5naWZ5KGlkZW50aXR5KX19IC8+CiAgICAgIDwvaGVhZD4KICAgICAgPGJvZHk+CiAgICAgICAge2NoaWxkcmVufQogICAgICAgIDxBbmFseXRpY3MgLz4KICAgICAgICA8U2Nyb2xsUmVzdG9yYXRpb24gbm9uY2U9e25vbmNlfSAvPgogICAgICAgIDxTY3JpcHRzIG5vbmNlPXtub25jZX0gLz4KICAgICAgPC9ib2R5PgogICAgPC9odG1sPgogICk7Cn0KCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEFwcCgpIHsKICByZXR1cm4gPE91dGxldCAvPjsKfQo=
+import {useEffect} from 'react';
+import {Links, Meta, Outlet, Scripts, ScrollRestoration} from 'react-router';
+import {useNonce} from '@shopify/hydrogen';
+import resetStyles from '~/styles/reset.css?url';
+import oesStyles from '~/styles/oes.css?url';
+
+const identity = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': 'https://omniechelonsounds.com/#organization',
+    name: 'Omni Echelon Sounds',
+    url: 'https://omniechelonsounds.com/',
+    logo: 'https://omniechelonsounds.com/logo.png',
+    email: 'label@omniechelonsounds.com',
+    sameAs: [
+      'https://www.instagram.com/allwayzinthemixx',
+      'https://soundcloud.com/allwayzinthemixx',
+      'https://www.youtube.com/@ALLWAYZWORLD',
+      'https://open.spotify.com/artist/7lu8CK1gQztFv3rlB0hqsb',
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': 'https://omniechelonsounds.com/#website',
+    name: 'Omni Echelon Sounds',
+    url: 'https://omniechelonsounds.com/',
+    publisher: {'@id': 'https://omniechelonsounds.com/#organization'},
+    inLanguage: 'en-US',
+  },
+];
+
+function Analytics() {
+  useEffect(() => {
+    const analyticsWindow = window as Window & {
+      dataLayer?: unknown[];
+      gtag?: (...args: unknown[]) => void;
+    };
+    analyticsWindow.dataLayer = analyticsWindow.dataLayer || [];
+    analyticsWindow.gtag = (...args: unknown[]) => {
+      analyticsWindow.dataLayer?.push(args);
+    };
+    analyticsWindow.gtag('js', new Date());
+    analyticsWindow.gtag('config', 'G-P5TQMTZZTV');
+
+    const script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=G-P5TQMTZZTV';
+    document.head.appendChild(script);
+    return () => script.remove();
+  }, []);
+  return null;
+}
+
+export function links() {
+  return [
+    {rel: 'preconnect', href: 'https://cdn.shopify.com'},
+    {rel: 'preconnect', href: 'https://open.spotify.com'},
+    {rel: 'preconnect', href: 'https://embed.music.apple.com'},
+    {rel: 'preconnect', href: 'https://w.soundcloud.com'},
+    {rel: 'icon', type: 'image/png', href: '/logo.png'},
+  ];
+}
+
+export function Layout({children}: {children?: React.ReactNode}) {
+  const nonce = useNonce();
+  return (
+    <html lang="en">
+      <head>
+        <meta charSet="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#050505" />
+        <link rel="stylesheet" href={resetStyles} />
+        <link rel="stylesheet" href={oesStyles} />
+        <Meta />
+        <Links />
+        <script type="application/ld+json" nonce={nonce} dangerouslySetInnerHTML={{__html: JSON.stringify(identity)}} />
+      </head>
+      <body>
+        {children}
+        <Analytics />
+        <ScrollRestoration nonce={nonce} />
+        <Scripts nonce={nonce} />
+      </body>
+    </html>
+  );
+}
+
+export default function App() {
+  return <Outlet />;
+}

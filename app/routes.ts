@@ -1,1 +1,6 @@
-aW1wb3J0IHtyb3V0ZSwgdHlwZSBSb3V0ZUNvbmZpZ30gZnJvbSAnQHJlYWN0LXJvdXRlci9kZXYvcm91dGVzJzsKaW1wb3J0IHtoeWRyb2dlblJvdXRlc30gZnJvbSAnQHNob3BpZnkvaHlkcm9nZW4nOwoKZXhwb3J0IGRlZmF1bHQgaHlkcm9nZW5Sb3V0ZXMoWwogIHJvdXRlKCcvJywgJ3JvdXRlcy9faW5kZXgudHN4JyksCl0pIHNhdGlzZmllcyBSb3V0ZUNvbmZpZzsK
+import {route, type RouteConfig} from '@react-router/dev/routes';
+import {hydrogenRoutes} from '@shopify/hydrogen';
+
+export default hydrogenRoutes([
+  route('/', 'routes/_index.tsx'),
+]) satisfies RouteConfig;

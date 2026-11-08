@@ -1,1 +1,217 @@
-aW1wb3J0IHR5cGUge1JvdXRlfSBmcm9tICcuLyt0eXBlcy9faW5kZXgnOwoKY29uc3QgVFJBQ0tTID0gWwogICdDSU5FTUFUSUMgUFJFU1NVUkUnLAogICdCSUdHRVIgVEhBTiBMSUZFJywKICAnTUFLRSBJVCBUSFJPVUdIJywKICAnRUxFVkFURScsCiAgJ0hBTkRTIElOIFRIRSBTS1knLAogICdESVNUUkFDVElPTlMnLAogICJDQU4nVCBBRkZPUkQgUkVGTEVDVElPTlMiLAogICdQUkVQQVJFIEZPUiBMQU5ESU5HJywKXTsKCmNvbnN0IFRJQ0tFUl9UUkFDS1MgPSBbCiAgLi4uVFJBQ0tTLm1hcCgodHJhY2spID0+ICh7dHJhY2ssIGtleTogJ2ZpcnN0LScgKyB0cmFja30pKSwKICAuLi5UUkFDS1MubWFwKCh0cmFjaykgPT4gKHt0cmFjaywga2V5OiAncmVwZWF0LScgKyB0cmFja30pKSwKXTsKCmNvbnN0IFNFUlZJQ0VTID0gWwogIHtudW06ICcwMScsIHRpdGxlOiAnUE9DS0VUIExPQ0tJTkcnLCBib2R5OiAnVGltaW5nLiBCb3VuY2UuIEZsb3cuIFdlIGhpdCBkaWZmZXJlbnQsIHlvdXIgZGVsaXZlcnkgc2l0cyBJTiB0aGUgYmVhdCwgbm90IG9uIHRvcCBvZiBpdC4nLCB0b25lOiAnZ29sZCd9LAogIHtudW06ICcwMicsIHRpdGxlOiAnVk9DQUwgVFJBTlNMQVRJT04nLCBib2R5OiAnQnJpbmcgdGhlIGVtb3Rpb24gZm9yd2FyZC4gTWFrZSBpdCBmZWx0LiBUaGUgZmVlbGluZyB5b3UgaGFkIHdoZW4geW91IHdyb3RlIGl0IGlzIHRoZSBmZWVsaW5nIHRoZXkgZ2V0IHdoZW4gdGhleSBoZWFyIGl0LicsIHRvbmU6ICdwaW5rJ30sCiAge251bTogJzAzJywgdGl0bGU6ICdBUlRJU1QgREVWRUxPUE1FTlQnLCBib2R5OiAnRmluZCB5b3VyIHNvdW5kLiBCdWlsZCB5b3VyIGxhbmUuIExldmVsIHVwIHdpdGggZGlyZWN0aW9uIGluc3RlYWQgb2YgZ3Vlc3NpbmcuJywgdG9uZTogJ2N5YW4nfSwKICB7bnVtOiAnMDQnLCB0aXRsZTogJ1NPVU5EIElERU5USVRZJywgYm9keTogJ1NvIHlvdSBkb27igJl0IHNvdW5kIGxpa2UgZXZlcnlib2R5IGVsc2UuIFNvdW5kIGxpa2UgWU9VLCBhIHNpZ25hdHVyZSwgbm90IGEgY29weS4nLCB0b25lOiAndmlvbGV0J30sCl07Cgpjb25zdCBNRVJDSCA9IFsKICB7bmFtZTogJ0NlbGVzdGlhbCBGbGFtZSBVbmlzZXggQ2hhbXBpb24gR3JhcGhpYyBIb29kaWUnLCBpbWFnZTogJ2h0dHBzOi8vY2RuLnNob3BpZnkuY29tL3MvZmlsZXMvMS8xMDAyLzY4OTYvNjE3OS9maWxlcy91bmlzZXgtY2hhbXBpb24tcG93ZXJibGVuZC1ob29kaWUtYmxhY2stZnJvbnQtNmFkZWFiYmRmMzA0Mi5qcGc/dj0xNzkyOTc3ODkxJywgaHJlZjogJ2h0dHBzOi8vd2VyaXNlYWJvdmUubGlmZS9wcm9kdWN0cy9jZWxlc3RpYWwtZmxhbWUtdW5pc2V4LWNoYW1waW9uLWdyYXBoaWMtaG9vZGllLTEnfSwKICB7bmFtZTogJ0x1Y2t5IEVuZXJneSB4IFdSQSBXb3JsZCBEb21pbmF0aW9uIEhvb2RpZScsIGltYWdlOiAnaHR0cHM6Ly9jZG4uc2hvcGlmeS5jb20vcy9maWxlcy8xLzEwMDIvNjg5Ni82MTc5L2ZpbGVzL3VuaXNleC1oZWF2eS1ibGVuZC1ob29kaWUtYmxhY2stZnJvbnQtNmFkZWFlMmRkOTg5ZC5qcGc/dj0xNzkyOTc4NTI1JywgaHJlZjogJ2h0dHBzOi8vd2VyaXNlYWJvdmUubGlmZS9wcm9kdWN0cy9sdWNreS1lbmVyZ3kteC13cmEtd29ybGQtZG9taW5hdGlvbi1ob29kaWUtMSd9LAogIHtuYW1lOiAnQUxMV0FZWiBORVZFUiBTRVRUTEXihKIgfCBDb3NtaWMgUmViZWxsaW9uIEhvb2RpZScsIGltYWdlOiAnaHR0cHM6Ly9jZG4uc2hvcGlmeS5jb20vcy9maWxlcy8xLzEwMDIvNjg5Ni82MTc5L2ZpbGVzL2FsbC1vdmVyLXByaW50LXVuaXNleC1jb3R0b24taG9vZGllLXdoaXRlLWZyb250LTZhZGVhNjM5ODUxMWMuanBnP3Y9MTc5Mjk3NjQ5OScsIGhyZWY6ICdodHRwczovL3dlcmlzZWFib3ZlLmxpZmUvcHJvZHVjdHMvYWxsd2F5ei1uZXZlci1zZXR0bGXihKItY29zbWljLXJlYmVsbGlvbi1ob29kaWUnfSwKICB7bmFtZTogJ0Rhcmtlc3QgTmlnaHRzIENyZXcgU3dlYXRzaGlydCB8IEdyYXBoaWMgU3RyZWV0d2VhcicsIGltYWdlOiAnaHR0cHM6Ly9jZG4uc2hvcGlmeS5jb20vcy9maWxlcy8xLzEwMDIvNjg5Ni82MTc5L2ZpbGVzL3VuaXNleC1wcmVtaXVtLXN3ZWF0c2hpcnQtYmxhY2stYmFjay02YWRlYzNhNmU4YjFlLmpwZz92PTE3OTI5ODM5ODgnLCBocmVmOiAnaHR0cHM6Ly93ZXJpc2VhYm92ZS5saWZlL3Byb2R1Y3RzL2Rhcmtlc3QtbmlnaHRzLWNyZXctc3dlYXRzaGlydC1ncmFwaGljLXN0cmVldHdlYXInfSwKXTsKCmV4cG9ydCBjb25zdCBtZXRhOiBSb3V0ZS5NZXRhRnVuY3Rpb24gPSAoKSA9PiBbCiAge3RpdGxlOiAnT21uaSBFY2hlbG9uIFNvdW5kcyB8IFRoZSBTaWduYWwnfSwKICB7bmFtZTogJ2Rlc2NyaXB0aW9uJywgY29udGVudDogJ0NpbmVtYXRpYyBwcmVzc3VyZS4gU291bmQgd2l0aCBwcmVzZW5jZS4gVGhlIGxhYmVsdmVyc2Ugb2YgQUxMV0FZWjogbXVzaWMsIGFydGlzdCBkZXZlbG9wbWVudCwgc291bmQgaWRlbnRpdHksIGFuZCBTaGlmdCBVbmxlYXNoZWQuJ30sCiAge3RhZ05hbWU6ICdsaW5rJywgcmVsOiAnY2Fub25pY2FsJywgaHJlZjogJ2h0dHBzOi8vb21uaWVjaGVsb25zb3VuZHMuY29tLyd9LAogIHtwcm9wZXJ0eTogJ29nOnR5cGUnLCBjb250ZW50OiAnd2Vic2l0ZSd9LAogIHtwcm9wZXJ0eTogJ29nOnNpdGVfbmFtZScsIGNvbnRlbnQ6ICdPbW5pIEVjaGVsb24gU291bmRzJ30sCiAge3Byb3BlcnR5OiAnb2c6dGl0bGUnLCBjb250ZW50OiAnT21uaSBFY2hlbG9uIFNvdW5kcyB8IFRoZSBTaWduYWwnfSwKICB7cHJvcGVydHk6ICdvZzpkZXNjcmlwdGlvbicsIGNvbnRlbnQ6ICdDaW5lbWF0aWMgcHJlc3N1cmUuIFNvdW5kIHdpdGggcHJlc2VuY2UuIFRoZSBsYWJlbHZlcnNlIG9mIEFMTFdBWVouJ30sCiAge3Byb3BlcnR5OiAnb2c6dXJsJywgY29udGVudDogJ2h0dHBzOi8vb21uaWVjaGVsb25zb3VuZHMuY29tLyd9LAogIHtwcm9wZXJ0eTogJ29nOmltYWdlJywgY29udGVudDogJ2h0dHBzOi8vb21uaWVjaGVsb25zb3VuZHMuY29tL09FU0hFUk8ud2VicCd9LAogIHtuYW1lOiAndHdpdHRlcjpjYXJkJywgY29udGVudDogJ3N1bW1hcnlfbGFyZ2VfaW1hZ2UnfSwKICB7bmFtZTogJ3R3aXR0ZXI6dGl0bGUnLCBjb250ZW50OiAnT21uaSBFY2hlbG9uIFNvdW5kcyB8IFRoZSBTaWduYWwnfSwKICB7bmFtZTogJ3R3aXR0ZXI6ZGVzY3JpcHRpb24nLCBjb250ZW50OiAnQ2luZW1hdGljIHByZXNzdXJlLiBTb3VuZCB3aXRoIHByZXNlbmNlLiBUaGUgbGFiZWx2ZXJzZSBvZiBBTExXQVlaLid9LAogIHtuYW1lOiAndHdpdHRlcjppbWFnZScsIGNvbnRlbnQ6ICdodHRwczovL29tbmllY2hlbG9uc291bmRzLmNvbS9PRVNIRVJPLndlYnAnfSwKXTsKCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIE9tbmlFY2hlbG9uU291bmRzKCkgewogIHJldHVybiAoCiAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLXNoZWxsIj4KICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1zdGFycyIgYXJpYS1oaWRkZW49InRydWUiIC8+CiAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtZ2xvdyBvZXMtZ2xvdy10b3AiIGFyaWEtaGlkZGVuPSJ0cnVlIiAvPgogICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLWdsb3cgb2VzLWdsb3ctYm90dG9tIiBhcmlhLWhpZGRlbj0idHJ1ZSIgLz4KCiAgICAgIDxoZWFkZXIgY2xhc3NOYW1lPSJvZXMtaGVhZGVyIj4KICAgICAgICA8YSBjbGFzc05hbWU9Im9lcy1icmFuZCIgaHJlZj0iI3RvcCIgYXJpYS1sYWJlbD0iT21uaSBFY2hlbG9uIFNvdW5kcyBob21lIj4KICAgICAgICAgIDxpbWcgc3JjPSIvbG9nby5wbmciIGFsdD0iT21uaSBFY2hlbG9uIFNvdW5kcyIgLz4KICAgICAgICA8L2E+CiAgICAgICAgPG5hdiBjbGFzc05hbWU9Im9lcy1uYXYiIGFyaWEtbGFiZWw9Ik1haW4gbmF2aWdhdGlvbiI+CiAgICAgICAgICA8YSBocmVmPSIjc291bmQiPlNvdW5kPC9hPgogICAgICAgICAgPGEgaHJlZj0iI3NlcnZpY2VzIj5Xb3JrIFdpdGggTWU8L2E+CiAgICAgICAgICA8YSBocmVmPSIjdHJhbnNtaXNzaW9uIj5UcmFuc21pc3Npb248L2E+CiAgICAgICAgICA8YSBocmVmPSIjbWVyY2giPk1lcmNoPC9hPgogICAgICAgICAgPGEgaHJlZj0iI3dvcmxkIj5Xb3JsZDwvYT4KICAgICAgICAgIDxhIGhyZWY9IiNidWlsZGluZy1kcmVhbXMiPkJ1aWxkaW5nIERyZWFtczwvYT4KICAgICAgICA8L25hdj4KICAgICAgICA8YSBjbGFzc05hbWU9Im9lcy1waWxsIG9lcy1waWxsLWhvdCIgaHJlZj0iaHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS9hbGx3YXl6aW50aGVtaXh4IiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub3JlZmVycmVyIj5ETSDigJxMT0NLIElO4oCdPC9hPgogICAgICA8L2hlYWRlcj4KCiAgICAgIDxtYWluIGlkPSJ0b3AiPgogICAgICAgIDxzZWN0aW9uIGNsYXNzTmFtZT0ib2VzLWhlcm8iPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1oZXJvLWFydCIgYXJpYS1oaWRkZW49InRydWUiIC8+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLWNvbnRhaW5lciBvZXMtaGVyby1pbm5lciI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtbGl2ZSI+PHNwYW4gLz4gU0lHTkFMIExJVkUg4oCUIFRSQU5TTUlTU0lPTiAwMDI8L2Rpdj4KICAgICAgICAgICAgPGgxIGNsYXNzTmFtZT0ib2VzLXdvcmRtYXJrIj48c3Bhbj5PTU5JPC9zcGFuPjxzcGFuPkVDSEVMT048L3NwYW4+PHNwYW4gY2xhc3NOYW1lPSJvZXMtb3V0bGluZSI+U09VTkRTPC9zcGFuPjwvaDE+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtaGVyby1ncmlkIj4KICAgICAgICAgICAgICA8ZGl2PgogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJvZXMtaGVyby1saW5lIj5Zb3VyIHNvdW5kIGlzIHRoZXJlLjxiciAvPjxzcGFuPkkgaGVscCB5b3UgaGVhciBpdC48L3NwYW4+PC9wPgogICAgICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJvZXMtY29weSBvZXMtbGVhZCI+WW91IGRvbuKAmXQgc291bmQgYmFkLiBZb3XigJlyZSBqdXN0IG5vdCBsb2NrZWQgaW4geWV0LiBDaW5lbWF0aWMgcHJvZHVjdGlvbiwgYXJ0aXN0IGRldmVsb3BtZW50LCBhbmQgc291bmQgaWRlbnRpdHkgZnJvbSB0aGUgbGFiZWx2ZXJzZSBvZiBBTExXQVlaLjwvcD4KICAgICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtYWN0aW9ucyI+CiAgICAgICAgICAgICAgICAgIDxhIGNsYXNzTmFtZT0ib2VzLWJ1dHRvbiBvZXMtYnV0dG9uLWhvdCIgaHJlZj0iI3NvdW5kIj5FbnRlciB0aGUgU291bmQ8L2E+CiAgICAgICAgICAgICAgICAgIDxhIGNsYXNzTmFtZT0ib2VzLWJ1dHRvbiBvZXMtYnV0dG9uLXF1aWV0IiBocmVmPSIjc2VydmljZXMiPldvcmsgV2l0aCBNZTwvYT4KICAgICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtcm9sZXMiPgogICAgICAgICAgICAgICAgPGRpdj48c3Ryb25nPjAxPC9zdHJvbmc+PHNwYW4+QXJ0aXN0PC9zcGFuPjwvZGl2PgogICAgICAgICAgICAgICAgPGRpdj48c3Ryb25nPjAyPC9zdHJvbmc+PHNwYW4+UHJvZHVjZXI8L3NwYW4+PC9kaXY+CiAgICAgICAgICAgICAgICA8ZGl2PjxzdHJvbmc+MDM8L3N0cm9uZz48c3Bhbj5FbmdpbmVlcjwvc3Bhbj48L2Rpdj4KICAgICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtdGlja2VyIiBhcmlhLWxhYmVsPSJTZWxlY3RlZCB0cmFja3MiPgogICAgICAgICAgICA8ZGl2PntUSUNLRVJfVFJBQ0tTLm1hcCgoe3RyYWNrLCBrZXl9KSA9PiA8c3BhbiBrZXk9e2tleX0+e3RyYWNrfTxiPuKcpjwvYj48L3NwYW4+KX08L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvc2VjdGlvbj4KCiAgICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJvZXMtc2VjdGlvbiBvZXMtY29udGFpbmVyIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtc2VjdGlvbi1oZWFkIj4KICAgICAgICAgICAgPGRpdj48cCBjbGFzc05hbWU9Im9lcy1raWNrZXIgb2VzLXBpbmsiPk5PVyBQTEFZSU5HPC9wPjxoMj5FTU9USU9OUyA8c3BhbiBjbGFzc05hbWU9Im9lcy1waW5rLWdyYWRpZW50Ij5JTiBNT1RJT048L3NwYW4+PC9oMj48L2Rpdj4KICAgICAgICAgICAgPHA+VGhlIGFsYnVtLiBTZXZlbiBzb25ncywgb25lIG1vdGlvbi4gUHJlc3MgcGxheSBhbmQgc3RheSBpbiBpdC48L3A+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtcGxheWVyLWdyaWQiPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLXBsYXllciI+PGlmcmFtZSBzcmM9Imh0dHBzOi8vZW1iZWQubXVzaWMuYXBwbGUuY29tL3VzL2FsYnVtL2Vtb3Rpb25zLWluLW1vdGlvbi8xODk1NDY1NjUwIiB0aXRsZT0iRW1vdGlvbnMgaW4gTW90aW9uIG9uIEFwcGxlIE11c2ljIiBsb2FkaW5nPSJsYXp5IiBhbGxvdz0iYXV0b3BsYXkgKjsgZW5jcnlwdGVkLW1lZGlhICo7IGZ1bGxzY3JlZW4gKjsgY2xpcGJvYXJkLXdyaXRlIiAvPjwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLXBsYXllciI+PGlmcmFtZSBzcmM9Imh0dHBzOi8vb3Blbi5zcG90aWZ5LmNvbS9lbWJlZC9hcnRpc3QvN2x1OENLMWdRenRGdjNybEIwaHFzYj91dG1fc291cmNlPWdlbmVyYXRvciZ0aGVtZT0wIiB0aXRsZT0iQUxMV0FZWiBvbiBTcG90aWZ5IiBsb2FkaW5nPSJsYXp5IiBhbGxvdz0iYXV0b3BsYXk7IGNsaXBib2FyZC13cml0ZTsgZW5jcnlwdGVkLW1lZGlhIiAvPjwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLXBsYXllciBvZXMtc291bmRjbG91ZCI+PGlmcmFtZSBzcmM9Imh0dHBzOi8vdy5zb3VuZGNsb3VkLmNvbS9wbGF5ZXIvP3VybD1odHRwcyUzQS8vYXBpLnNvdW5kY2xvdWQuY29tL3RyYWNrcy9zb3VuZGNsb3VkJTI1M0F0cmFja3MlMjUzQTIzMjk4MjQzODMmY29sb3I9JTIzZjVjNTE4JmF1dG9fcGxheT1mYWxzZSZoaWRlX3JlbGF0ZWQ9ZmFsc2Umc2hvd19jb21tZW50cz10cnVlJnNob3dfdXNlcj10cnVlJnNob3dfcmVwb3N0cz1mYWxzZSZzaG93X3RlYXNlcj10cnVlIiB0aXRsZT0iQUxMV0FZWiBvbiBTb3VuZENsb3VkIiBsb2FkaW5nPSJsYXp5IiBhbGxvdz0iYXV0b3BsYXkiIC8+PC9kaXY+CiAgICAgICAgPC9zZWN0aW9uPgoKICAgICAgICA8c2VjdGlvbiBpZD0ic291bmQiIGNsYXNzTmFtZT0ib2VzLWJhbmQiPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1jb250YWluZXIgb2VzLXNlY3Rpb24iPgogICAgICAgICAgICA8cCBjbGFzc05hbWU9Im9lcy1raWNrZXIiPlRIRSBTT1VORDwvcD4KICAgICAgICAgICAgPGgyPldIQVQgTElWRVMgSU4gVEhJUyBXT1JMRDwvaDI+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtZm91ci1ncmlkIj4KICAgICAgICAgICAgICB7WwogICAgICAgICAgICAgICAgWydDaW5lbWF0aWMnLCAnSGVhdnkgZW1vdGlvbiwgbW92ZW1lbnQsIHNjYWxlLCBhbmQgaW1wYWN0LiddLAogICAgICAgICAgICAgICAgWydEYXJrJywgJ1NoYWRvdywgcHJlc3N1cmUsIHRlbnNpb24sIGFuZCB3ZWlnaHQuJ10sCiAgICAgICAgICAgICAgICBbJ1Bvc3QtVGltZScsICdOb3QgcmV0cm8uIE5vdCBmdXR1cmlzdGljLiBTb21ld2hlcmUgYmV5b25kIGJvdGguJ10sCiAgICAgICAgICAgICAgICBbJ1BlcnNvbmFsJywgJ0Egc2lnbmF0dXJlIHNvdW5kIHdvcmxkLCBub3QgZmlsbGVyIGZvciB0aGUgc2hlbGYuJ10sCiAgICAgICAgICAgICAgXS5tYXAoKFt0aXRsZSwgYm9keV0pID0+IDxhcnRpY2xlIGNsYXNzTmFtZT0ib2VzLWNhcmQiIGtleT17dGl0bGV9PjxoMz57dGl0bGV9PC9oMz48cD57Ym9keX08L3A+PC9hcnRpY2xlPil9CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLWNhdGFsb2ciPgogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ib2VzLWtpY2tlciBvZXMtZ29sZCI+Q0FUQUxPRyAvLyBTRUxFQ1RFRCBXT1JLUzwvcD4KICAgICAgICAgICAgICB7VFJBQ0tTLm1hcCgodHJhY2ssIGluZGV4KSA9PiA8YSBjbGFzc05hbWU9Im9lcy10cmFjayIga2V5PXt0cmFja30gaHJlZj0iaHR0cHM6Ly9vcGVuLnNwb3RpZnkuY29tL2FydGlzdC83bHU4Q0sxZ1F6dEZ2M3JsQjBocXNiIiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub3JlZmVycmVyIj48c3Bhbj48c21hbGw+e1N0cmluZyhpbmRleCArIDEpLnBhZFN0YXJ0KDIsICcwJyl9PC9zbWFsbD57dHJhY2t9PC9zcGFuPjxpIGFyaWEtaGlkZGVuPSJ0cnVlIj48YiAvPjxiIC8+PGIgLz48YiAvPjxiIC8+PC9pPjwvYT4pfQogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvc2VjdGlvbj4KCiAgICAgICAgPHNlY3Rpb24gaWQ9InNlcnZpY2VzIiBjbGFzc05hbWU9Im9lcy1jb250YWluZXIgb2VzLXNlY3Rpb24iPgogICAgICAgICAgPHAgY2xhc3NOYW1lPSJvZXMta2lja2VyIG9lcy1nb2xkIj5BUlRJU1QgREVWRUxPUE1FTlQgTEFCRUw8L3A+CiAgICAgICAgICA8aDI+TUlYSU5HIMK3IFRJTUlORyDCtyA8c3BhbiBjbGFzc05hbWU9Im9lcy1nb2xkLWdyYWRpZW50Ij5JREVOVElUWTwvc3Bhbj48L2gyPgogICAgICAgICAgPHAgY2xhc3NOYW1lPSJvZXMtY29weSBvZXMtc2VjdGlvbi1jb3B5Ij5XZSBkb27igJl0IGp1c3QgZGV2ZWxvcCBhcnRpc3RzLiBXZSBkZXZlbG9wIHByZXNlbmNlLiBFdmVyeSBzZXNzaW9uIGlzIGFib3V0IHJlZmluaW5nIHlvdXIgc291bmQsIGRlZmluaW5nIHlvdXIgaWRlbnRpdHksIGFuZCBidWlsZGluZyBhIGNhdGFsb2cgdGhhdCBjb25uZWN0cyBsb25nIGFmdGVyIHRoZSBtdXNpYyBzdG9wcy4gVGhlIGdvYWwgaXNu4oCZdCB0byBiZSBoZWFyZC4gSXTigJlzIHRvIGJlIHJlbWVtYmVyZWQuPC9wPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1zZXJ2aWNlLWdyaWQiPgogICAgICAgICAgICB7U0VSVklDRVMubWFwKChzZXJ2aWNlKSA9PiA8YXJ0aWNsZSBjbGFzc05hbWU9Im9lcy1jYXJkIG9lcy1zZXJ2aWNlIiBrZXk9e3NlcnZpY2UubnVtfT48cCBjbGFzc05hbWU9e2BvZXMtc2VydmljZS1udW0gdG9uZS0ke3NlcnZpY2UudG9uZX1gfT57c2VydmljZS5udW19PC9wPjxoMz57c2VydmljZS50aXRsZX08L2gzPjxwPntzZXJ2aWNlLmJvZHl9PC9wPjwvYXJ0aWNsZT4pfQogICAgICAgICAgPC9kaXY+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLWxvY2tpbiI+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ib2VzLWtpY2tlciBvZXMtZ29sZCI+U0VSSU9VUyBBUlRJU1RTIE9OTFk8L3A+CiAgICAgICAgICAgIDxoMz5SRUxFQVNFIFJFQURZLCBOT1QgREVNTyBSRUFEWS48L2gzPgogICAgICAgICAgICA8cD5PbmUgbWVzc2FnZSBzdGFydHMgaXQuIERNIHRoZSB3b3JkcyBhbmQgd2UgYnVpbGQgeW91ciBzb3VuZCBmcm9tIHdoZXJlIGl0IGFjdHVhbGx5IGlzLjwvcD4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1hY3Rpb25zIj4KICAgICAgICAgICAgICA8YSBjbGFzc05hbWU9Im9lcy1idXR0b24gb2VzLWJ1dHRvbi1ob3QiIGhyZWY9Imh0dHBzOi8vd3d3Lmluc3RhZ3JhbS5jb20vYWxsd2F5emludGhlbWl4eCIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9yZWZlcnJlciI+RE0g4oCcTE9DSyBJTuKAnSDihpI8L2E+CiAgICAgICAgICAgICAgPGEgY2xhc3NOYW1lPSJvZXMtYnV0dG9uIG9lcy1idXR0b24tcXVpZXQiIGhyZWY9Im1haWx0bzpsYWJlbEBvbW5pZWNoZWxvbnNvdW5kcy5jb20/c3ViamVjdD1MT0NLJTIwSU4lMjAlRTIlODAlOTQlMjBBcnRpc3QlMjBEZXZlbG9wbWVudCZib2R5PU5hbWU6JTBBQXJ0aXN0JTIwbmFtZTolMEFXaGVyZSUyMHlvdXIlMjBzb3VuZCUyMGlzJTIwcmlnaHQlMjBub3c6JTBBV2hlcmUlMjB5b3UlMjB3YW50JTIwaXQ6Ij5FbWFpbCB0aGUgTGFiZWw8L2E+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPC9kaXY+CiAgICAgICAgPC9zZWN0aW9uPgoKICAgICAgICA8c2VjdGlvbiBpZD0idHJhbnNtaXNzaW9uIiBjbGFzc05hbWU9Im9lcy1iYW5kIG9lcy10cmFuc21pc3Npb24iPgogICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1jb250YWluZXIgb2VzLXNlY3Rpb24iPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLWxpdmUiPjxzcGFuIC8+IE5FVyBTSUdOQUw8L2Rpdj4KICAgICAgICAgICAgPGgyPk5FWFQgTVVTSUMgU1RBUjwvaDI+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ib2VzLWtpY2tlciBvZXMtZ29sZCI+QUxMV0FZWiDigKIgMjAyNjwvcD4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1sb2NraW4gb2VzLWZlYXR1cmUiPgogICAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ib2VzLWtpY2tlciBvZXMtZ29sZCI+QVJUSVNUIEZFQVRVUkUgLy8gQUxMV0FZWjwvcD4KICAgICAgICAgICAgICA8aDM+VEhFIE5FWFQgQ0hBUFRFUiBTVEFSVFMgSEVSRS48L2gzPgogICAgICAgICAgICAgIDxwPkEgbmV3IHN0YWdlLiBBIG5ldyBzaWduYWwuIERpc2NvdmVyIEFMTFdBWVogb24gTmV4dCBNdXNpYyBTdGFyIDIwMjYsIHdhdGNoIHRoZSBwZXJmb3JtYW5jZXMgYW5kIHNob3cgeW91ciBzdXBwb3J0LjwvcD4KICAgICAgICAgICAgICA8YSBjbGFzc05hbWU9Im9lcy1idXR0b24gb2VzLWJ1dHRvbi1ob3QiIGhyZWY9Imh0dHBzOi8vdGhlbmV4dG11c2ljc3Rhci5jb20vMjAyNi9hbGx3YXl6IiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub3JlZmVycmVyIj5WaXNpdCBBTExXQVlaIG9uIE5leHQgTXVzaWMgU3RhciDihpI8L2E+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLXZpZGVvLWdyaWQiPgogICAgICAgICAgICAgIDxkaXY+PHAgY2xhc3NOYW1lPSJvZXMta2lja2VyIj5CSUdHRVIgVEhBTiBMSUZFIOKAlCBPRkZJQ0lBTCBWSURFTzwvcD48ZGl2IGNsYXNzTmFtZT0ib2VzLXZpZGVvIj48aWZyYW1lIHNyYz0iaHR0cHM6Ly93d3cueW91dHViZS5jb20vZW1iZWQvNUJiODFPMXUybzAiIHRpdGxlPSJCaWdnZXIgVGhhbiBMaWZlIiBsb2FkaW5nPSJsYXp5IiBhbGxvd0Z1bGxTY3JlZW4gLz48L2Rpdj48L2Rpdj4KICAgICAgICAgICAgICA8ZGl2PjxwIGNsYXNzTmFtZT0ib2VzLWtpY2tlciI+QVJUSVNUIERFVkVMT1BNRU5UIOKAlCBUSEUgU0lHTkFMPC9wPjxkaXYgY2xhc3NOYW1lPSJvZXMtdmlkZW8iPjxpZnJhbWUgc3JjPSJodHRwczovL3d3dy55b3V0dWJlLmNvbS9lbWJlZC9NTElBeUI1RWZxOCIgdGl0bGU9IkFydGlzdCBEZXZlbG9wbWVudCBTaWduYWwiIGxvYWRpbmc9ImxhenkiIGFsbG93RnVsbFNjcmVlbiAvPjwvZGl2PjwvZGl2PgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvc2VjdGlvbj4KCiAgICAgICAgPHNlY3Rpb24gY2xhc3NOYW1lPSJvZXMtY29udGFpbmVyIG9lcy1zZWN0aW9uIG9lcy1wb2RjYXN0Ij4KICAgICAgICAgIDxkaXY+PHAgY2xhc3NOYW1lPSJvZXMta2lja2VyIG9lcy1nb2xkIj5USEUgUE9EQ0FTVDwvcD48aDI+U0hJRlQ8YnIgLz5VTkxFQVNIRUQ8L2gyPjxwIGNsYXNzTmFtZT0ib2VzLWNvcHkiPkJyYW5kaW5nLCBmYXNoaW9uLCBtdXNpYywgZW50cmVwcmVuZXVyc2hpcCwgaW50ZW50aW9uYWwgbGl2aW5nLCByZWFsIHRhbGsgZnJvbSBpbnNpZGUgdGhlIGdyaW5kLCBieSBBTExXQVlaaW50aGVNSVhYLjwvcD48ZGl2IGNsYXNzTmFtZT0ib2VzLWVxdWFsaXplciIgYXJpYS1oaWRkZW49InRydWUiPntbMTQsMjQsMTAsMzAsMTYsMjYsOCwyMCwxMiwyOCwxOCw5LDIyLDE1XS5tYXAoKGhlaWdodCk9PjxiIGtleT17aGVpZ2h0fSBzdHlsZT17e2hlaWdodH19IC8+KX08L2Rpdj48L2Rpdj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtcGxheWVyIj48aWZyYW1lIHNyYz0iaHR0cHM6Ly9vcGVuLnNwb3RpZnkuY29tL2VtYmVkL3Nob3cvMDMzcU9yUU1CUGNsMFl5bWxlWllORT91dG1fc291cmNlPWdlbmVyYXRvciIgdGl0bGU9IlNoaWZ0IFVubGVhc2hlZCBwb2RjYXN0IiBsb2FkaW5nPSJsYXp5IiBhbGxvd0Z1bGxTY3JlZW4gYWxsb3c9ImF1dG9wbGF5OyBjbGlwYm9hcmQtd3JpdGU7IGVuY3J5cHRlZC1tZWRpYTsgZnVsbHNjcmVlbjsgcGljdHVyZS1pbi1waWN0dXJlIiAvPjwvZGl2PgogICAgICAgIDwvc2VjdGlvbj4KCiAgICAgICAgPHNlY3Rpb24gaWQ9Im1lcmNoIiBjbGFzc05hbWU9Im9lcy1iYW5kIj4KICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtY29udGFpbmVyIG9lcy1zZWN0aW9uIj4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJvZXMta2lja2VyIj5ORVcgQVJSSVZBTFM8L3A+CiAgICAgICAgICAgIDxoMj5XRSBSSVNFIEFCT1ZFIDxzcGFuIGNsYXNzTmFtZT0ib2VzLWdvbGQtZ3JhZGllbnQiPkNPTExFQ1RJT048L3NwYW4+PC9oMj4KICAgICAgICAgICAgPHAgY2xhc3NOYW1lPSJvZXMtY29weSBvZXMtc2VjdGlvbi1jb3B5Ij5Gb3JnZWQgdW5kZXIgcHJlc3N1cmUsIGJ1aWx0IHRvIGVuZHVyZS4gRWFjaCBwaWVjZSBlbWJvZGllcyByZXNpbGllbmNlLCBmb3IgdGhvc2Ugd2hvIHJpc2UgYWJvdmUgdGhlIG5vaXNlIGFuZCBtb3ZlIHdpdGggcXVpZXQgaW50ZW50aW9uLjwvcD4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1tZXJjaC1ncmlkIj4KICAgICAgICAgICAgICB7TUVSQ0gubWFwKChpdGVtKSA9PiA8YSBjbGFzc05hbWU9Im9lcy1tZXJjaCIga2V5PXtpdGVtLm5hbWV9IGhyZWY9e2l0ZW0uaHJlZn0gdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9yZWZlcnJlciI+PGRpdj48aW1nIHNyYz17aXRlbS5pbWFnZX0gYWx0PXtpdGVtLm5hbWV9IGxvYWRpbmc9ImxhenkiIC8+PC9kaXY+PHA+e2l0ZW0ubmFtZX08L3A+PC9hPil9CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8YSBjbGFzc05hbWU9Im9lcy1idXR0b24gb2VzLWJ1dHRvbi1xdWlldCIgaHJlZj0iaHR0cHM6Ly93ZXJpc2VhYm92ZS5saWZlL2NvbGxlY3Rpb25zL2FsbCIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9yZWZlcnJlciI+U2hvcCB0aGUgRnVsbCBDb2xsZWN0aW9uIOKGkjwvYT4KICAgICAgICAgIDwvZGl2PgogICAgICAgIDwvc2VjdGlvbj4KCiAgICAgICAgPHNlY3Rpb24gaWQ9IndvcmxkIiBjbGFzc05hbWU9Im9lcy1jb250YWluZXIgb2VzLXNlY3Rpb24gb2VzLXdvcmxkIj4KICAgICAgICAgIDxkaXY+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ib2VzLWtpY2tlciI+QUJPVVQ8L3A+PGgyPkZJTEwgVEhFIFZPSUQ8L2gyPgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLXdvcmxkLWNvcHkiPjxwPk9NTkkgRUNIRUxPTiBTT1VORFMgaXMgd2hlcmUgc291bmQgdHVybnMgaW50byBpZGVudGl0eS4gVGhlIGdvYWwgaXMgbm90IGp1c3QgdG8gbWFrZSBzb21ldGhpbmcgeW91IGhlYXIuIFRoZSBnb2FsIGlzIHRvIG1ha2Ugc29tZXRoaW5nIHlvdSBmZWVsIG1vdmluZyB0aHJvdWdoIHlvdS48L3A+PHA+RGFyayBlZGdlcy4gQ2luZW1hdGljIHdlaWdodC4gTW90aW9uLiBUZW5zaW9uLiBSZWxlYXNlLiBUaGlzIGlzIHRoZSBob21lIG9mIHRoZSB2aXNpb24gYmVoaW5kIHRoZSBzb3VuZCwgYW5kIHRoZSBlbmVyZ3kgZHJpdmluZyBpdC48L3A+PC9kaXY+CiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPSJvZXMtdGhyZWUtZ3JpZCI+CiAgICAgICAgICAgICAgPGFydGljbGUgY2xhc3NOYW1lPSJvZXMtY2FyZCI+PHNtYWxsPjAxPC9zbWFsbD48aDM+U3RhdGVtZW50PC9oMz48cD5BIHJhdyBtZXNzYWdlIGFib3V0IHdoYXQgdGhlIGJyYW5kIG1lYW5zIGFuZCB3aGVyZSBpdOKAmXMgaGVhZGVkLjwvcD48L2FydGljbGU+CiAgICAgICAgICAgICAgPGFydGljbGUgY2xhc3NOYW1lPSJvZXMtY2FyZCI+PHNtYWxsPjAyPC9zbWFsbD48aDM+QXVkaW88L2gzPjxwPkZlYXR1cmVkIHBsYXllcnMsIHJlZWxzLCBhbmQgc29uaWMgdHJhaWxlcnMgZnJvbSB0aGUgY2F0YWxvZy48L3A+PC9hcnRpY2xlPgogICAgICAgICAgICAgIDxhcnRpY2xlIGNsYXNzTmFtZT0ib2VzLWNhcmQiPjxzbWFsbD4wMzwvc21hbGw+PGgzPlByZXNlbmNlPC9oMz48cD5WaXN1YWwgaWRlbnRpdHksIG1vb2QsIGFuZCBhIGNsZWFuIGNvbnRhY3QgcG9pbnQgZm9yIHNlcmlvdXMgd29yay48L3A+PC9hcnRpY2xlPgogICAgICAgICAgICA8L2Rpdj4KICAgICAgICAgIDwvZGl2PgogICAgICAgICAgPGFzaWRlIGNsYXNzTmFtZT0ib2VzLWNvcmUiPjxwIGNsYXNzTmFtZT0ib2VzLWtpY2tlciBvZXMtZ29sZCI+Q09SRSBTSUdOQUw8L3A+PHN0cm9uZz5FbW90aW9uIGluIG1vdGlvbi48L3N0cm9uZz48c3Ryb25nPkNpbmVtYXRpYyBwcmVzc3VyZS48L3N0cm9uZz48c3Ryb25nPlNvdW5kIHdpdGggcHJlc2VuY2UuPC9zdHJvbmc+PHN0cm9uZyBjbGFzc05hbWU9Im9lcy1nb2xkLWdyYWRpZW50Ij5CdWlsdCBmcm9tIGluc3RpbmN0LCB2aXNpb24sIGFuZCBhdG1vc3BoZXJlLjwvc3Ryb25nPjwvYXNpZGU+CiAgICAgICAgPC9zZWN0aW9uPgoKICAgICAgICA8c2VjdGlvbiBpZD0iYnVpbGRpbmctZHJlYW1zIiBjbGFzc05hbWU9Im9lcy1iYW5kIG9lcy1idWlsZGluZyI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLWNvbnRhaW5lciBvZXMtc2VjdGlvbiBvZXMtYnVpbGRpbmctZ3JpZCI+CiAgICAgICAgICAgIDxkaXY+PHAgY2xhc3NOYW1lPSJvZXMta2lja2VyIG9lcy1nb2xkIj5CRVlPTkQgVEhFIE1VU0lDIOKAoiBUSEUgUEFSRU5UIE1JU1NJT048L3A+PGgyPkJVSUxESU5HIDxzcGFuIGNsYXNzTmFtZT0ib2VzLWdvbGQtZ3JhZGllbnQiPkRSRUFNUy48L3NwYW4+PC9oMj48cCBjbGFzc05hbWU9Im9lcy1jb3B5Ij5UaGUgY3JlYXRpdmUgdW5pdmVyc2UgaGFzIGEgZ3JlYXRlciBwdXJwb3NlLiBCdWlsZGluZyBEcmVhbXMgaXMgYSBtaXNzaW9uLWxlZCBpbml0aWF0aXZlIGZvY3VzZWQgb24gaGVscGluZyBwZW9wbGUgcmVidWlsZCB0aGVpciBsaXZlcyB0aHJvdWdoIHN0cnVjdHVyZSwgZGlnbml0eSwgcHJhY3RpY2FsIHJlc291cmNlcywgYW5kIGh1bWFuIHN1cHBvcnQuPC9wPjxwIGNsYXNzTmFtZT0ib2VzLWNvcHkiPkl0cyB3b3JrIGlzIG9yZ2FuaXplZCBhcm91bmQgZml2ZSBwaWxsYXJzOiBSRVNUT1JFLCBGVUVMLCBCVUlMRCwgQ09OTkVDVCwgYW5kIEdST1cuIFBSRVpaVVJFIEFJIGlzIGJlaW5nIGRldmVsb3BlZCBhcyBhIGNvbXBhbmlvbiB0ZWNobm9sb2d5IGluIHNlcnZpY2Ugb2YgdGhhdCBtaXNzaW9uLCB3aXRoIHBlb3BsZSBhbHdheXMgYXQgdGhlIGNlbnRlci48L3A+PGEgY2xhc3NOYW1lPSJvZXMtYnV0dG9uIG9lcy1idXR0b24taG90IiBocmVmPSJodHRwczovL2J1aWxkaW5nZHJlYW1zLmxpZmUiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vcmVmZXJyZXIiPkV4cGxvcmUgQnVpbGRpbmcgRHJlYW1zIOKGlzwvYT48L2Rpdj4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1waWxsYXJzIj48cCBjbGFzc05hbWU9Im9lcy1raWNrZXIgb2VzLWdvbGQiPkZJVkUgUElMTEFSUyDigKIgT05FIE1JU1NJT048L3A+PGRpdiBjbGFzc05hbWU9Im9lcy1waWxsYXItZ3JpZCI+e1tbJzAxJywnUkVTVE9SRScsJ1N0YWJpbGl0eSAmIHJlc3RvcmF0aW9uJ10sWycwMicsJ0ZVRUwnLCdFc3NlbnRpYWwgbmVlZHMnXSxbJzAzJywnQlVJTEQnLCdTa2lsbHMgJiBvcHBvcnR1bml0eSddLFsnMDQnLCdDT05ORUNUJywnUGVvcGxlICYgY29tbXVuaXR5J10sWycwNScsJ0dST1cnLCdJbmRlcGVuZGVuY2UgJiBwcm9ncmVzcyddXS5tYXAoKFtudW0sdGl0bGUsYm9keV0pPT48ZGl2IGtleT17bnVtfT48c21hbGw+e251bX08L3NtYWxsPjxzdHJvbmc+e3RpdGxlfTwvc3Ryb25nPjxzcGFuPntib2R5fTwvc3Bhbj48L2Rpdj4pfTwvZGl2PjxwIGNsYXNzTmFtZT0ib2VzLWRpc2NsYWltZXIiPkJ1aWxkaW5nIERyZWFtcyBpcyBjdXJyZW50bHkgaW4gZm9ybWF0aW9uLiBUaGlzIGNvbm5lY3Rpb24gaW50cm9kdWNlcyBpdHMgbWlzc2lvbiBhbmQgZGlyZWN0cyB2aXNpdG9ycyB0byBpdHMgZGVkaWNhdGVkIHdlYnNpdGU7IGl0IGRvZXMgbm90IGltcGx5IGluY29ycG9yYXRlZCBvciB0YXgtZXhlbXB0IHN0YXR1cy48L3A+PC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L3NlY3Rpb24+CgogICAgICAgIDxmb290ZXIgaWQ9ImNvbnRhY3QiIGNsYXNzTmFtZT0ib2VzLWZvb3RlciI+CiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLWNvbnRhaW5lciBvZXMtc2VjdGlvbiI+CiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT0ib2VzLWtpY2tlciI+Q09OVEFDVDwvcD48aDI+Q09OTkVDVCBUTyBUSEUgVklTSU9OLjwvaDI+PHAgY2xhc3NOYW1lPSJvZXMtY29weSI+S2VlcCBpdCBkaXJlY3QuIEtlZXAgaXQgcGVyc29uYWwuIFNlcmlvdXMgd29yayBvbmx5LjwvcD4KICAgICAgICAgICAgPGRpdiBjbGFzc05hbWU9Im9lcy1hY3Rpb25zIj4KICAgICAgICAgICAgICA8YSBjbGFzc05hbWU9Im9lcy1idXR0b24gb2VzLWJ1dHRvbi1ob3QiIGhyZWY9Im1haWx0bzpsYWJlbEBvbW5pZWNoZWxvbnNvdW5kcy5jb20/c3ViamVjdD1PTU5JJTIwRUNIRUxPTiUyMElOUVVJUlkmYm9keT1OYW1lOiUwQVByb2plY3Q6JTBBQnVkZ2V0OiUwQU1lc3NhZ2U6Ij5FbWFpbCB0aGUgTGFiZWw8L2E+CiAgICAgICAgICAgICAgPGEgY2xhc3NOYW1lPSJvZXMtYnV0dG9uIG9lcy1idXR0b24tcXVpZXQiIGhyZWY9Imh0dHBzOi8vd3d3Lmluc3RhZ3JhbS5jb20vYWxsd2F5emludGhlbWl4eCIgdGFyZ2V0PSJfYmxhbmsiIHJlbD0ibm9yZWZlcnJlciI+SW5zdGFncmFtPC9hPgogICAgICAgICAgICAgIDxhIGNsYXNzTmFtZT0ib2VzLWJ1dHRvbiBvZXMtYnV0dG9uLXF1aWV0IiBocmVmPSJodHRwczovL3NvdW5kY2xvdWQuY29tL2FsbHdheXppbnRoZW1peHgiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vcmVmZXJyZXIiPlNvdW5kQ2xvdWQ8L2E+CiAgICAgICAgICAgICAgPGEgY2xhc3NOYW1lPSJvZXMtYnV0dG9uIG9lcy1idXR0b24tcXVpZXQiIGhyZWY9Imh0dHBzOi8vd3d3LnlvdXR1YmUuY29tL0BBTExXQVlaV09STEQiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vcmVmZXJyZXIiPllvdVR1YmU8L2E+CiAgICAgICAgICAgIDwvZGl2PgogICAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT0ib2VzLWZvb3Rlci1ib3R0b20iPjxzcGFuPsKpIDIwMjYgT21uaSBFY2hlbG9uIFNvdW5kcyDigJQgQWxsIFJpZ2h0cyBSZXNlcnZlZDwvc3Bhbj48c3Bhbj5BbiBPbW5pIEVjaGVsb24gd29ybGQg4oCiIFVuZGVyIHRoZSBQUkVaWlVSRSBSSVpFIGZsYWc8L3NwYW4+PC9kaXY+CiAgICAgICAgICA8L2Rpdj4KICAgICAgICA8L2Zvb3Rlcj4KICAgICAgPC9tYWluPgogICAgPC9kaXY+CiAgKTsKfQo=
+import type {Route} from './+types/_index';
+
+const TRACKS = [
+  'CINEMATIC PRESSURE',
+  'BIGGER THAN LIFE',
+  'MAKE IT THROUGH',
+  'ELEVATE',
+  'HANDS IN THE SKY',
+  'DISTRACTIONS',
+  "CAN'T AFFORD REFLECTIONS",
+  'PREPARE FOR LANDING',
+];
+
+const TICKER_TRACKS = [
+  ...TRACKS.map((track) => ({track, key: 'first-' + track})),
+  ...TRACKS.map((track) => ({track, key: 'repeat-' + track})),
+];
+
+const SERVICES = [
+  {num: '01', title: 'POCKET LOCKING', body: 'Timing. Bounce. Flow. We hit different, your delivery sits IN the beat, not on top of it.', tone: 'gold'},
+  {num: '02', title: 'VOCAL TRANSLATION', body: 'Bring the emotion forward. Make it felt. The feeling you had when you wrote it is the feeling they get when they hear it.', tone: 'pink'},
+  {num: '03', title: 'ARTIST DEVELOPMENT', body: 'Find your sound. Build your lane. Level up with direction instead of guessing.', tone: 'cyan'},
+  {num: '04', title: 'SOUND IDENTITY', body: 'So you don’t sound like everybody else. Sound like YOU, a signature, not a copy.', tone: 'violet'},
+];
+
+const MERCH = [
+  {name: 'Celestial Flame Unisex Champion Graphic Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-champion-powerblend-hoodie-black-front-6adeabbdf3042.jpg?v=1792977891', href: 'https://weriseabove.life/products/celestial-flame-unisex-champion-graphic-hoodie-1'},
+  {name: 'Lucky Energy x WRA World Domination Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-heavy-blend-hoodie-black-front-6adeae2dd989d.jpg?v=1792978525', href: 'https://weriseabove.life/products/lucky-energy-x-wra-world-domination-hoodie-1'},
+  {name: 'ALLWAYZ NEVER SETTLE™ | Cosmic Rebellion Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/all-over-print-unisex-cotton-hoodie-white-front-6adea6398511c.jpg?v=1792976499', href: 'https://weriseabove.life/products/allwayz-never-settle™-cosmic-rebellion-hoodie'},
+  {name: 'Darkest Nights Crew Sweatshirt | Graphic Streetwear', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-premium-sweatshirt-black-back-6adec3a6e8b1e.jpg?v=1792983988', href: 'https://weriseabove.life/products/darkest-nights-crew-sweatshirt-graphic-streetwear'},
+];
+
+export const meta: Route.MetaFunction = () => [
+  {title: 'Omni Echelon Sounds | The Signal'},
+  {name: 'description', content: 'Cinematic pressure. Sound with presence. The labelverse of ALLWAYZ: music, artist development, sound identity, and Shift Unleashed.'},
+  {tagName: 'link', rel: 'canonical', href: 'https://omniechelonsounds.com/'},
+  {property: 'og:type', content: 'website'},
+  {property: 'og:site_name', content: 'Omni Echelon Sounds'},
+  {property: 'og:title', content: 'Omni Echelon Sounds | The Signal'},
+  {property: 'og:description', content: 'Cinematic pressure. Sound with presence. The labelverse of ALLWAYZ.'},
+  {property: 'og:url', content: 'https://omniechelonsounds.com/'},
+  {property: 'og:image', content: 'https://omniechelonsounds.com/OESHERO.webp'},
+  {name: 'twitter:card', content: 'summary_large_image'},
+  {name: 'twitter:title', content: 'Omni Echelon Sounds | The Signal'},
+  {name: 'twitter:description', content: 'Cinematic pressure. Sound with presence. The labelverse of ALLWAYZ.'},
+  {name: 'twitter:image', content: 'https://omniechelonsounds.com/OESHERO.webp'},
+];
+
+export default function OmniEchelonSounds() {
+  return (
+    <div className="oes-shell">
+      <div className="oes-stars" aria-hidden="true" />
+      <div className="oes-glow oes-glow-top" aria-hidden="true" />
+      <div className="oes-glow oes-glow-bottom" aria-hidden="true" />
+
+      <header className="oes-header">
+        <a className="oes-brand" href="#top" aria-label="Omni Echelon Sounds home">
+          <img src="/logo.png" alt="Omni Echelon Sounds" />
+        </a>
+        <nav className="oes-nav" aria-label="Main navigation">
+          <a href="#sound">Sound</a>
+          <a href="#services">Work With Me</a>
+          <a href="#transmission">Transmission</a>
+          <a href="#merch">Merch</a>
+          <a href="#world">World</a>
+          <a href="#building-dreams">Building Dreams</a>
+        </nav>
+        <a className="oes-pill oes-pill-hot" href="https://www.instagram.com/allwayzinthemixx" target="_blank" rel="noreferrer">DM “LOCK IN”</a>
+      </header>
+
+      <main id="top">
+        <section className="oes-hero">
+          <div className="oes-hero-art" aria-hidden="true" />
+          <div className="oes-container oes-hero-inner">
+            <div className="oes-live"><span /> SIGNAL LIVE — TRANSMISSION 002</div>
+            <h1 className="oes-wordmark"><span>OMNI</span><span>ECHELON</span><span className="oes-outline">SOUNDS</span></h1>
+            <div className="oes-hero-grid">
+              <div>
+                <p className="oes-hero-line">Your sound is there.<br /><span>I help you hear it.</span></p>
+                <p className="oes-copy oes-lead">You don’t sound bad. You’re just not locked in yet. Cinematic production, artist development, and sound identity from the labelverse of ALLWAYZ.</p>
+                <div className="oes-actions">
+                  <a className="oes-button oes-button-hot" href="#sound">Enter the Sound</a>
+                  <a className="oes-button oes-button-quiet" href="#services">Work With Me</a>
+                </div>
+              </div>
+              <div className="oes-roles">
+                <div><strong>01</strong><span>Artist</span></div>
+                <div><strong>02</strong><span>Producer</span></div>
+                <div><strong>03</strong><span>Engineer</span></div>
+              </div>
+            </div>
+          </div>
+          <div className="oes-ticker" aria-label="Selected tracks">
+            <div>{TICKER_TRACKS.map(({track, key}) => <span key={key}>{track}<b>✦</b></span>)}</div>
+          </div>
+        </section>
+
+        <section className="oes-section oes-container">
+          <div className="oes-section-head">
+            <div><p className="oes-kicker oes-pink">NOW PLAYING</p><h2>EMOTIONS <span className="oes-pink-gradient">IN MOTION</span></h2></div>
+            <p>The album. Seven songs, one motion. Press play and stay in it.</p>
+          </div>
+          <div className="oes-player-grid">
+            <div className="oes-player"><iframe src="https://embed.music.apple.com/us/album/emotions-in-motion/1895465650" title="Emotions in Motion on Apple Music" loading="lazy" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" /></div>
+            <div className="oes-player"><iframe src="https://open.spotify.com/embed/artist/7lu8CK1gQztFv3rlB0hqsb?utm_source=generator&theme=0" title="ALLWAYZ on Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media" /></div>
+          </div>
+          <div className="oes-player oes-soundcloud"><iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2329824383&color=%23f5c518&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true" title="ALLWAYZ on SoundCloud" loading="lazy" allow="autoplay" /></div>
+        </section>
+
+        <section id="sound" className="oes-band">
+          <div className="oes-container oes-section">
+            <p className="oes-kicker">THE SOUND</p>
+            <h2>WHAT LIVES IN THIS WORLD</h2>
+            <div className="oes-four-grid">
+              {[
+                ['Cinematic', 'Heavy emotion, movement, scale, and impact.'],
+                ['Dark', 'Shadow, pressure, tension, and weight.'],
+                ['Post-Time', 'Not retro. Not futuristic. Somewhere beyond both.'],
+                ['Personal', 'A signature sound world, not filler for the shelf.'],
+              ].map(([title, body]) => <article className="oes-card" key={title}><h3>{title}</h3><p>{body}</p></article>)}
+            </div>
+            <div className="oes-catalog">
+              <p className="oes-kicker oes-gold">CATALOG // SELECTED WORKS</p>
+              {TRACKS.map((track, index) => <a className="oes-track" key={track} href="https://open.spotify.com/artist/7lu8CK1gQztFv3rlB0hqsb" target="_blank" rel="noreferrer"><span><small>{String(index + 1).padStart(2, '0')}</small>{track}</span><i aria-hidden="true"><b /><b /><b /><b /><b /></i></a>)}
+            </div>
+          </div>
+        </section>
+
+        <section id="services" className="oes-container oes-section">
+          <p className="oes-kicker oes-gold">ARTIST DEVELOPMENT LABEL</p>
+          <h2>MIXING · TIMING · <span className="oes-gold-gradient">IDENTITY</span></h2>
+          <p className="oes-copy oes-section-copy">We don’t just develop artists. We develop presence. Every session is about refining your sound, defining your identity, and building a catalog that connects long after the music stops. The goal isn’t to be heard. It’s to be remembered.</p>
+          <div className="oes-service-grid">
+            {SERVICES.map((service) => <article className="oes-card oes-service" key={service.num}><p className={`oes-service-num tone-${service.tone}`}>{service.num}</p><h3>{service.title}</h3><p>{service.body}</p></article>)}
+          </div>
+          <div className="oes-lockin">
+            <p className="oes-kicker oes-gold">SERIOUS ARTISTS ONLY</p>
+            <h3>RELEASE READY, NOT DEMO READY.</h3>
+            <p>One message starts it. DM the words and we build your sound from where it actually is.</p>
+            <div className="oes-actions">
+              <a className="oes-button oes-button-hot" href="https://www.instagram.com/allwayzinthemixx" target="_blank" rel="noreferrer">DM “LOCK IN” →</a>
+              <a className="oes-button oes-button-quiet" href="mailto:label@omniechelonsounds.com?subject=LOCK%20IN%20%E2%80%94%20Artist%20Development&body=Name:%0AArtist%20name:%0AWhere%20your%20sound%20is%20right%20now:%0AWhere%20you%20want%20it:">Email the Label</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="transmission" className="oes-band oes-transmission">
+          <div className="oes-container oes-section">
+            <div className="oes-live"><span /> NEW SIGNAL</div>
+            <h2>NEXT MUSIC STAR</h2>
+            <p className="oes-kicker oes-gold">ALLWAYZ • 2026</p>
+            <div className="oes-lockin oes-feature">
+              <p className="oes-kicker oes-gold">ARTIST FEATURE // ALLWAYZ</p>
+              <h3>THE NEXT CHAPTER STARTS HERE.</h3>
+              <p>A new stage. A new signal. Discover ALLWAYZ on Next Music Star 2026, watch the performances and show your support.</p>
+              <a className="oes-button oes-button-hot" href="https://thenextmusicstar.com/2026/allwayz" target="_blank" rel="noreferrer">Visit ALLWAYZ on Next Music Star →</a>
+            </div>
+            <div className="oes-video-grid">
+              <div><p className="oes-kicker">BIGGER THAN LIFE — OFFICIAL VIDEO</p><div className="oes-video"><iframe src="https://www.youtube.com/embed/5Bb81O1u2o0" title="Bigger Than Life" loading="lazy" allowFullScreen /></div></div>
+              <div><p className="oes-kicker">ARTIST DEVELOPMENT — THE SIGNAL</p><div className="oes-video"><iframe src="https://www.youtube.com/embed/MLIAyB5Efq8" title="Artist Development Signal" loading="lazy" allowFullScreen /></div></div>
+            </div>
+          </div>
+        </section>
+
+        <section className="oes-container oes-section oes-podcast">
+          <div><p className="oes-kicker oes-gold">THE PODCAST</p><h2>SHIFT<br />UNLEASHED</h2><p className="oes-copy">Branding, fashion, music, entrepreneurship, intentional living, real talk from inside the grind, by ALLWAYZintheMIXX.</p><div className="oes-equalizer" aria-hidden="true">{[14,24,10,30,16,26,8,20,12,28,18,9,22,15].map((height)=><b key={height} style={{height}} />)}</div></div>
+          <div className="oes-player"><iframe src="https://open.spotify.com/embed/show/033qOrQMBPcl0YymleZYNE?utm_source=generator" title="Shift Unleashed podcast" loading="lazy" allowFullScreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" /></div>
+        </section>
+
+        <section id="merch" className="oes-band">
+          <div className="oes-container oes-section">
+            <p className="oes-kicker">NEW ARRIVALS</p>
+            <h2>WE RISE ABOVE <span className="oes-gold-gradient">COLLECTION</span></h2>
+            <p className="oes-copy oes-section-copy">Forged under pressure, built to endure. Each piece embodies resilience, for those who rise above the noise and move with quiet intention.</p>
+            <div className="oes-merch-grid">
+              {MERCH.map((item) => <a className="oes-merch" key={item.name} href={item.href} target="_blank" rel="noreferrer"><div><img src={item.image} alt={item.name} loading="lazy" /></div><p>{item.name}</p></a>)}
+            </div>
+            <a className="oes-button oes-button-quiet" href="https://weriseabove.life/collections/all" target="_blank" rel="noreferrer">Shop the Full Collection →</a>
+          </div>
+        </section>
+
+        <section id="world" className="oes-container oes-section oes-world">
+          <div>
+            <p className="oes-kicker">ABOUT</p><h2>FILL THE VOID</h2>
+            <div className="oes-world-copy"><p>OMNI ECHELON SOUNDS is where sound turns into identity. The goal is not just to make something you hear. The goal is to make something you feel moving through you.</p><p>Dark edges. Cinematic weight. Motion. Tension. Release. This is the home of the vision behind the sound, and the energy driving it.</p></div>
+            <div className="oes-three-grid">
+              <article className="oes-card"><small>01</small><h3>Statement</h3><p>A raw message about what the brand means and where it’s headed.</p></article>
+              <article className="oes-card"><small>02</small><h3>Audio</h3><p>Featured players, reels, and sonic trailers from the catalog.</p></article>
+              <article className="oes-card"><small>03</small><h3>Presence</h3><p>Visual identity, mood, and a clean contact point for serious work.</p></article>
+            </div>
+          </div>
+          <aside className="oes-core"><p className="oes-kicker oes-gold">CORE SIGNAL</p><strong>Emotion in motion.</strong><strong>Cinematic pressure.</strong><strong>Sound with presence.</strong><strong className="oes-gold-gradient">Built from instinct, vision, and atmosphere.</strong></aside>
+        </section>
+
+        <section id="building-dreams" className="oes-band oes-building">
+          <div className="oes-container oes-section oes-building-grid">
+            <div><p className="oes-kicker oes-gold">BEYOND THE MUSIC • THE PARENT MISSION</p><h2>BUILDING <span className="oes-gold-gradient">DREAMS.</span></h2><p className="oes-copy">The creative universe has a greater purpose. Building Dreams is a mission-led initiative focused on helping people rebuild their lives through structure, dignity, practical resources, and human support.</p><p className="oes-copy">Its work is organized around five pillars: RESTORE, FUEL, BUILD, CONNECT, and GROW. PREZZURE AI is being developed as a companion technology in service of that mission, with people always at the center.</p><a className="oes-button oes-button-hot" href="https://buildingdreams.life" target="_blank" rel="noreferrer">Explore Building Dreams ↗</a></div>
+            <div className="oes-pillars"><p className="oes-kicker oes-gold">FIVE PILLARS • ONE MISSION</p><div className="oes-pillar-grid">{[['01','RESTORE','Stability & restoration'],['02','FUEL','Essential needs'],['03','BUILD','Skills & opportunity'],['04','CONNECT','People & community'],['05','GROW','Independence & progress']].map(([num,title,body])=><div key={num}><small>{num}</small><strong>{title}</strong><span>{body}</span></div>)}</div><p className="oes-disclaimer">Building Dreams is currently in formation. This connection introduces its mission and directs visitors to its dedicated website; it does not imply incorporated or tax-exempt status.</p></div>
+          </div>
+        </section>
+
+        <footer id="contact" className="oes-footer">
+          <div className="oes-container oes-section">
+            <p className="oes-kicker">CONTACT</p><h2>CONNECT TO THE VISION.</h2><p className="oes-copy">Keep it direct. Keep it personal. Serious work only.</p>
+            <div className="oes-actions">
+              <a className="oes-button oes-button-hot" href="mailto:label@omniechelonsounds.com?subject=OMNI%20ECHELON%20INQUIRY&body=Name:%0AProject:%0ABudget:%0AMessage:">Email the Label</a>
+              <a className="oes-button oes-button-quiet" href="https://www.instagram.com/allwayzinthemixx" target="_blank" rel="noreferrer">Instagram</a>
+              <a className="oes-button oes-button-quiet" href="https://soundcloud.com/allwayzinthemixx" target="_blank" rel="noreferrer">SoundCloud</a>
+              <a className="oes-button oes-button-quiet" href="https://www.youtube.com/@ALLWAYZWORLD" target="_blank" rel="noreferrer">YouTube</a>
+            </div>
+            <div className="oes-footer-bottom"><span>© 2026 Omni Echelon Sounds — All Rights Reserved</span><span>An Omni Echelon world • Under the PREZZURE RIZE flag</span></div>
+          </div>
+        </footer>
+      </main>
+    </div>
+  );
+}

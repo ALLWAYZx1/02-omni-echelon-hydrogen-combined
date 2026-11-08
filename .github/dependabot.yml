@@ -1,1 +1,12 @@
-dmVyc2lvbjogMgp1cGRhdGVzOgogIC0gcGFja2FnZS1lY29zeXN0ZW06ICJucG0iCiAgICBkaXJlY3Rvcnk6ICIvIgogICAgc2NoZWR1bGU6CiAgICAgIGludGVydmFsOiAid2Vla2x5IgogICAgZ3JvdXBzOgogICAgICByZWFjdC1yb3V0ZXItZmFtaWx5OgogICAgICAgIHBhdHRlcm5zOgogICAgICAgICAgLSAicmVhY3Qtcm91dGVyIgogICAgICAgICAgLSAicmVhY3Qtcm91dGVyLWRvbSIKICAgICAgICAgIC0gIkByZWFjdC1yb3V0ZXIvKiIK
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    groups:
+      react-router-family:
+        patterns:
+          - "react-router"
+          - "react-router-dom"
+          - "@react-router/*"

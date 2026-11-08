@@ -1,1 +1,12 @@
-aW1wb3J0ICogYXMgc2VydmVyQnVpbGQgZnJvbSAndmlydHVhbDpyZWFjdC1yb3V0ZXIvc2VydmVyLWJ1aWxkJzsKaW1wb3J0IHtjcmVhdGVSZXF1ZXN0SGFuZGxlciwgUm91dGVyQ29udGV4dFByb3ZpZGVyfSBmcm9tICdyZWFjdC1yb3V0ZXInOwoKLy8gT0VTIGlzIGEgc3RvcmUtZnJlZSBsYWJlbCBzaXRlLiBVc2UgUmVhY3QgUm91dGVyJ3MgZnJhbWV3b3JrIGhhbmRsZXIgZGlyZWN0bHk7Ci8vIGRvIG5vdCBpbml0aWFsaXplIGEgU2hvcGlmeSBTdG9yZWZyb250IGNsaWVudCBvciBiaW5kIHRoaXMgcHJvamVjdCB0byBhIHNob3AuCmNvbnN0IGhhbmRsZVJlcXVlc3QgPSBjcmVhdGVSZXF1ZXN0SGFuZGxlcihzZXJ2ZXJCdWlsZCwgcHJvY2Vzcy5lbnYuTk9ERV9FTlYpOwoKZXhwb3J0IGRlZmF1bHQgewogIGFzeW5jIGZldGNoKHJlcXVlc3Q6IFJlcXVlc3QpOiBQcm9taXNlPFJlc3BvbnNlPiB7CiAgICByZXR1cm4gaGFuZGxlUmVxdWVzdChyZXF1ZXN0LCBuZXcgUm91dGVyQ29udGV4dFByb3ZpZGVyKCkpOwogIH0sCn07Cg==
+import * as serverBuild from 'virtual:react-router/server-build';
+import {createRequestHandler, RouterContextProvider} from 'react-router';
+
+// OES is a store-free label site. Use React Router's framework handler directly;
+// do not initialize a Shopify Storefront client or bind this project to a shop.
+const handleRequest = createRequestHandler(serverBuild, process.env.NODE_ENV);
+
+export default {
+  async fetch(request: Request): Promise<Response> {
+    return handleRequest(request, new RouterContextProvider());
+  },
+};
