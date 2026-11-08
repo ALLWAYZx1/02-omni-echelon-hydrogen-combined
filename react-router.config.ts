@@ -1,13 +1,8 @@
 import type {Config} from '@react-router/dev/config';
 import {hydrogenPreset} from '@shopify/hydrogen/react-router-preset';
+import {vercelPreset} from '@vercel/react-router/vite';
 
-/**
- * React Router 7.9.x Configuration for Hydrogen
- *
- * Same Hydrogen preset as the Oxygen line (it only sets app directory,
- * SSR, and future flags — the Oxygen worker output comes from the
- * mini-oxygen Vite plugin, which this branch does not load).
- */
+// Keep Oxygen for local development; emit Vercel's server bundle manifest on Vercel.
 export default {
-  presets: [hydrogenPreset()],
+  presets: [process.env.VERCEL ? vercelPreset() : hydrogenPreset()],
 } satisfies Config;

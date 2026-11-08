@@ -58,3 +58,30 @@ The Hydrogen preset may note that standard Shopify commerce routes are absent. T
 ## Production safety
 
 The existing Next.js deployment remains the production source of truth until SOUNDWAVE approves merge, deployment, and DNS/cutover. No production deployment automation or credentials are included.
+
+## Combined app on Vercel
+
+The original label page is represented in the Hydrogen home route. Vercel
+builds (`VERCEL=1`) use the Vercel React Router preset and Node SSR; local
+development retains Hydrogen / mini-oxygen. Use `npm ci --include=dev`,
+`npm run build`, and automatic output-directory detection on Vercel.
+
+The missing `/logo.png` is restored byte-for-byte from the original site's
+current `public/logo.png` (SHA-256 `951cc617c1e254337c1d087a55fc48c0a8a297f04fa6bb8a12c14c5d8c2ae5d5`).
+It is the existing live-site asset, not the previously requested transparent
+master, which is still unavailable. The original Speed Insights integration
+is carried over using its React component. GA4 remains G-P5TQMTZZTV.
+
+The earlier deliberate Hydrogen changes remain: merch is display-only with
+no hardcoded prices or WRA product links; contact uses the existing Hydrogen
+`label@omniechelonsounds.com` address. The original Next.js repository,
+project, and custom domain are not changed by this combination.
+
+Verify both hosting modes:
+
+```bash
+VERCEL=1 npm run build
+VERCEL=1 npm run typecheck
+npm run build
+npm run typecheck
+```
