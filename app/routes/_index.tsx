@@ -37,10 +37,10 @@ const SERVICES = [
 ];
 
 const MERCH = [
-  {name: 'Celestial Flame Unisex Champion Graphic Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-champion-powerblend-hoodie-black-front-6adeabbdf3042.jpg?v=1792977891'},
-  {name: 'Lucky Energy x WRA World Domination Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-heavy-blend-hoodie-black-front-6adeae2dd989d.jpg?v=1792978525'},
-  {name: 'ALLWAYZ NEVER SETTLE™ | Cosmic Rebellion Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/all-over-print-unisex-cotton-hoodie-white-front-6adea6398511c.jpg?v=1792976499'},
-  {name: 'Darkest Nights Crew Sweatshirt | Graphic Streetwear', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-premium-sweatshirt-black-back-6adec3a6e8b1e.jpg?v=1792983988'},
+  {name: 'Celestial Flame Unisex Champion Graphic Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-champion-powerblend-hoodie-black-front-6adeabbdf3042.jpg?v=1792977891', href: 'https://weriseabove.life/products/celestial-flame-unisex-champion-graphic-hoodie-1'},
+  {name: 'Lucky Energy x WRA World Domination Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-heavy-blend-hoodie-black-front-6adeae2dd989d.jpg?v=1792978525', href: 'https://weriseabove.life/products/lucky-energy-x-wra-world-domination-hoodie-1'},
+  {name: 'ALLWAYZ NEVER SETTLE™ | Cosmic Rebellion Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/all-over-print-unisex-cotton-hoodie-white-front-6adea6398511c.jpg?v=1792976499', href: 'https://weriseabove.life/products/allwayz-never-settle™-cosmic-rebellion-hoodie'},
+  {name: 'Darkest Nights Crew Sweatshirt | Graphic Streetwear', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-premium-sweatshirt-black-back-6adec3a6e8b1e.jpg?v=1792983988', href: 'https://weriseabove.life/products/darkest-nights-crew-sweatshirt-graphic-streetwear'},
 ];
 
 export const meta: Route.MetaFunction = () => [
@@ -187,8 +187,9 @@ export default function OmniEchelonSounds() {
             <h2>WE RISE ABOVE <span className="oes-gold-gradient">COLLECTION</span></h2>
             <p className="oes-copy oes-section-copy">Forged under pressure, built to endure. Each piece embodies resilience, for those who rise above the noise and move with quiet intention.</p>
             <div className="oes-merch-grid">
-              {MERCH.map((item) => <article className="oes-merch" key={item.name}><div><img src={item.image} alt={item.name} loading="lazy" /></div><p>{item.name}</p></article>)}
+              {MERCH.map((item) => <a className="oes-merch" key={item.name} href={item.href} target="_blank" rel="noreferrer"><div><img src={item.image} alt={item.name} loading="lazy" /></div><p>{item.name}</p></a>)}
             </div>
+            <a className="oes-button oes-button-quiet" href="https://weriseabove.life/collections/all" target="_blank" rel="noreferrer">Shop the Full Collection →</a>
           </div>
         </section>
 
