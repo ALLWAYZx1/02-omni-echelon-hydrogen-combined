@@ -5,7 +5,7 @@ import {extname, resolve, sep} from 'node:path';
 import {createRequestListener} from '@react-router/node';
 import {RouterContextProvider} from 'react-router';
 
-const clientRoot = resolve('build/client');
+const clientRoot = resolve('dist/client');
 const contentTypes = {
   '.css': 'text/css; charset=utf-8',
   '.html': 'text/html; charset=utf-8',
@@ -22,7 +22,7 @@ const contentTypes = {
 };
 
 const handleRequest = createRequestListener({
-  build: () => import('./build/server/index.js'),
+  build: () => import('./dist/server/index.js'),
   mode: process.env.NODE_ENV,
   getLoadContext: () => new RouterContextProvider(),
 });
