@@ -8,6 +8,7 @@
     "build": "react-router build",
     "dev": "react-router dev --port 3101",
     "preview": "react-router build && vite preview --port 3101",
+    "start": "node server.mjs",
     "typecheck": "react-router typegen && tsc --noEmit"
   },
   "dependencies": {
