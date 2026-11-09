@@ -49,7 +49,6 @@ export default async function handleRequest(
     </NonceProvider>,
     {
       nonce,
-      signal: request.signal,
       onError(error: unknown) {
         responseStatusCode = 500;
         console.error(error);
