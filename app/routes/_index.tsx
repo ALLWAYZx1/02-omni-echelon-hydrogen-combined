@@ -69,7 +69,7 @@ export default function OmniEchelonSounds() {
 
       <header className="oes-header">
         <a className="oes-brand" href="#top" aria-label="Omni Echelon Sounds home">
-          <img src="/logo.png" alt="Omni Echelon Sounds" />
+          <img src="/OES%20LOGO%20CHAINZ.PNG" alt="Omni Echelon Sounds" />
         </a>
         <nav className="oes-nav" aria-label="Main navigation">
           <a href="#sound">Sound</a>

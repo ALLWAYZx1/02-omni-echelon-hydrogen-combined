@@ -27,7 +27,7 @@ const identity = [
     '@id': 'https://omniechelonsounds.com/#organization',
     name: 'Omni Echelon Sounds',
     url: 'https://omniechelonsounds.com/',
-    logo: 'https://omniechelonsounds.com/logo.png',
+    logo: 'https://omniechelonsounds.com/OES%20LOGO%20CHAINZ.PNG',
     email: 'label@omniechelonsounds.com',
     sameAs: [
       'https://www.instagram.com/allwayzinthemixx',
@@ -109,7 +109,7 @@ export function links() {
     {rel: 'preconnect', href: 'https://open.spotify.com'},
     {rel: 'preconnect', href: 'https://embed.music.apple.com'},
     {rel: 'preconnect', href: 'https://w.soundcloud.com'},
-    {rel: 'icon', type: 'image/png', href: '/logo.png'},
+    {rel: 'icon', type: 'image/png', href: '/OES%20LOGO%20CHAINZ.PNG'},
   ];
 }
 
