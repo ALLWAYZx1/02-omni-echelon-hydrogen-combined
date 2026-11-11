@@ -48,7 +48,13 @@ async function serveAsset(request, response) {
     response.setHeader('Content-Length', info.size);
     response.setHeader(
       'Cache-Control',
-      pathname.startsWith('/assets/') ? 'public, max-age=31536000, immutable' : 'public, max-age=3600',
+      pathname.startsWith('/assets/')
+        ? 'public, max-age=31536000, immutable'
+        : // Speed pass 2026-11-10: site images were re-downloading hourly.
+          // Art swaps ship under new filenames, so a 30-day cache is safe.
+          /\.(webp|png|jpe?g|svg|ico)$/i.test(pathname)
+          ? 'public, max-age=2592000'
+          : 'public, max-age=3600',
     );
     if (request.method === 'HEAD') response.end();
     else createReadStream(filePath).pipe(response);
