@@ -1,4 +1,42 @@
+import {useState} from 'react';
 import type {Route} from './+types/_index';
+
+// Speed pass 2026-11-10: third-party players are tap-to-play facades.
+// An iframe (and its scripts) loads only after a visitor taps play, so
+// Apple / Spotify / SoundCloud / YouTube cost nothing on page load.
+function EmbedFacade({label, sub, src, title, allow, allowFullScreen}: {
+  label: string;
+  sub: string;
+  src: string;
+  title: string;
+  allow?: string;
+  allowFullScreen?: boolean;
+}) {
+  const [active, setActive] = useState(false);
+  if (active) {
+    return <iframe src={src} title={title} allow={allow} allowFullScreen={allowFullScreen} autoFocus />;
+  }
+  return (
+    <button type="button" className="oes-facade" onClick={() => setActive(true)} aria-label={`Play: ${title}`}>
+      <span className="oes-facade-play" aria-hidden="true">▶</span>
+      <span className="oes-facade-label">{label}</span>
+      <span className="oes-facade-sub">{sub}</span>
+    </button>
+  );
+}
+
+function VideoFacade({id, title}: {id: string; title: string}) {
+  const [active, setActive] = useState(false);
+  if (active) {
+    return <iframe src={`https://www.youtube.com/embed/${id}?autoplay=1`} title={title} allow="autoplay; encrypted-media" allowFullScreen autoFocus />;
+  }
+  return (
+    <button type="button" className="oes-facade oes-facade-video" onClick={() => setActive(true)} aria-label={`Play video: ${title}`}>
+      <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" />
+      <span className="oes-facade-play" aria-hidden="true">▶</span>
+    </button>
+  );
+}
 
 const TRACKS = [
   'CINEMATIC PRESSURE',
@@ -37,10 +75,10 @@ const SERVICES = [
 ];
 
 const MERCH = [
-  {name: 'Celestial Flame Unisex Champion Graphic Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-champion-powerblend-hoodie-black-front-6adeabbdf3042.jpg?v=1792977891', href: 'https://weriseabove.life/products/celestial-flame-unisex-champion-graphic-hoodie-1'},
-  {name: 'Lucky Energy x WRA World Domination Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-heavy-blend-hoodie-black-front-6adeae2dd989d.jpg?v=1792978525', href: 'https://weriseabove.life/products/lucky-energy-x-wra-world-domination-hoodie-1'},
-  {name: 'ALLWAYZ NEVER SETTLE™ | Cosmic Rebellion Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/all-over-print-unisex-cotton-hoodie-white-front-6adea6398511c.jpg?v=1792976499', href: 'https://weriseabove.life/products/allwayz-never-settle™-cosmic-rebellion-hoodie'},
-  {name: 'Darkest Nights Crew Sweatshirt | Graphic Streetwear', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-premium-sweatshirt-black-back-6adec3a6e8b1e.jpg?v=1792983988', href: 'https://weriseabove.life/products/darkest-nights-crew-sweatshirt-graphic-streetwear'},
+  {name: 'Celestial Flame Unisex Champion Graphic Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-champion-powerblend-hoodie-black-front-6adeabbdf3042.jpg?v=1792977891&width=640', href: 'https://weriseabove.life/products/celestial-flame-unisex-champion-graphic-hoodie-1'},
+  {name: 'Lucky Energy x WRA World Domination Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-heavy-blend-hoodie-black-front-6adeae2dd989d.jpg?v=1792978525&width=640', href: 'https://weriseabove.life/products/lucky-energy-x-wra-world-domination-hoodie-1'},
+  {name: 'ALLWAYZ NEVER SETTLE™ | Cosmic Rebellion Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/all-over-print-unisex-cotton-hoodie-white-front-6adea6398511c.jpg?v=1792976499&width=640', href: 'https://weriseabove.life/products/allwayz-never-settle™-cosmic-rebellion-hoodie'},
+  {name: 'Darkest Nights Crew Sweatshirt | Graphic Streetwear', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-premium-sweatshirt-black-back-6adec3a6e8b1e.jpg?v=1792983988&width=640', href: 'https://weriseabove.life/products/darkest-nights-crew-sweatshirt-graphic-streetwear'},
 ];
 
 export const meta: Route.MetaFunction = () => [
@@ -69,7 +107,7 @@ export default function OmniEchelonSounds() {
 
       <header className="oes-header">
         <a className="oes-brand" href="#top" aria-label="Omni Echelon Sounds home">
-          <img src="/OES%20LOGO%20CHAINZ.PNG" alt="Omni Echelon Sounds" />
+          <img src="/logo-header.webp" alt="Omni Echelon Sounds" width="396" height="264" decoding="async" />
         </a>
         <nav className="oes-nav" aria-label="Main navigation">
           <a href="#sound">Sound</a>
@@ -115,10 +153,10 @@ export default function OmniEchelonSounds() {
             <p>The album. Seven songs, one motion. Press play and stay in it.</p>
           </div>
           <div className="oes-player-grid">
-            <div className="oes-player"><iframe src="https://embed.music.apple.com/us/album/emotions-in-motion/1895465650" title="Emotions in Motion on Apple Music" loading="lazy" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" /></div>
-            <div className="oes-player"><iframe src="https://open.spotify.com/embed/artist/7lu8CK1gQztFv3rlB0hqsb?utm_source=generator&theme=0" title="ALLWAYZ on Spotify" loading="lazy" allow="autoplay; clipboard-write; encrypted-media" /></div>
+            <div className="oes-player"><EmbedFacade label="EMOTIONS IN MOTION" sub="Play on Apple Music" src="https://embed.music.apple.com/us/album/emotions-in-motion/1895465650" title="Emotions in Motion on Apple Music" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" /></div>
+            <div className="oes-player"><EmbedFacade label="ALLWAYZ" sub="Play on Spotify" src="https://open.spotify.com/embed/artist/7lu8CK1gQztFv3rlB0hqsb?utm_source=generator&theme=0" title="ALLWAYZ on Spotify" allow="autoplay; clipboard-write; encrypted-media" /></div>
           </div>
-          <div className="oes-player oes-soundcloud"><iframe src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2329824383&color=%23f5c518&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true" title="ALLWAYZ on SoundCloud" loading="lazy" allow="autoplay" /></div>
+          <div className="oes-player oes-soundcloud"><EmbedFacade label="ALLWAYZ" sub="Play on SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2329824383&color=%23f5c518&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true" title="ALLWAYZ on SoundCloud" allow="autoplay" /></div>
         </section>
 
         <section id="sound" className="oes-band">
@@ -170,15 +208,15 @@ export default function OmniEchelonSounds() {
               <a className="oes-button oes-button-hot" href="https://thenextmusicstar.com/2026/allwayz" target="_blank" rel="noreferrer">Visit ALLWAYZ on Next Music Star →</a>
             </div>
             <div className="oes-video-grid">
-              <div><p className="oes-kicker">BIGGER THAN LIFE — OFFICIAL VIDEO</p><div className="oes-video"><iframe src="https://www.youtube.com/embed/5Bb81O1u2o0" title="Bigger Than Life" loading="lazy" allowFullScreen /></div></div>
-              <div><p className="oes-kicker">ARTIST DEVELOPMENT — THE SIGNAL</p><div className="oes-video"><iframe src="https://www.youtube.com/embed/MLIAyB5Efq8" title="Artist Development Signal" loading="lazy" allowFullScreen /></div></div>
+              <div><p className="oes-kicker">BIGGER THAN LIFE — OFFICIAL VIDEO</p><div className="oes-video"><VideoFacade id="5Bb81O1u2o0" title="Bigger Than Life" /></div></div>
+              <div><p className="oes-kicker">ARTIST DEVELOPMENT — THE SIGNAL</p><div className="oes-video"><VideoFacade id="MLIAyB5Efq8" title="Artist Development Signal" /></div></div>
             </div>
           </div>
         </section>
 
         <section className="oes-container oes-section oes-podcast">
           <div><p className="oes-kicker oes-gold">THE PODCAST</p><h2>SHIFT<br />UNLEASHED</h2><p className="oes-copy">Branding, fashion, music, entrepreneurship, intentional living, real talk from inside the grind, by ALLWAYZintheMIXX.</p><div className="oes-equalizer" aria-hidden="true">{[14,24,10,30,16,26,8,20,12,28,18,9,22,15].map((height)=><b key={height} style={{height}} />)}</div></div>
-          <div className="oes-player"><iframe src="https://open.spotify.com/embed/show/033qOrQMBPcl0YymleZYNE?utm_source=generator" title="Shift Unleashed podcast" loading="lazy" allowFullScreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" /></div>
+          <div className="oes-player"><EmbedFacade label="SHIFT UNLEASHED" sub="Play the podcast on Spotify" src="https://open.spotify.com/embed/show/033qOrQMBPcl0YymleZYNE?utm_source=generator" title="Shift Unleashed podcast" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowFullScreen /></div>
         </section>
 
         <section id="merch" className="oes-band">

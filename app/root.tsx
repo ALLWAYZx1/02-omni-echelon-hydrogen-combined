@@ -1,6 +1,5 @@
 import {useEffect} from 'react';
 import type {Route} from './+types/root';
-import {SpeedInsights} from '@vercel/speed-insights/react';
 import {Links, Meta, Outlet, Scripts, ScrollRestoration} from 'react-router';
 import {useNonce} from '@shopify/hydrogen';
 import resetStyles from '~/styles/reset.css?url';
@@ -105,11 +104,13 @@ function Analytics() {
 
 export function links() {
   return [
+    // Speed pass 2026-11-10: hero is the LCP surface - fetch it first.
+    {rel: 'preload', as: 'image', href: '/OESHERO.webp', fetchPriority: 'high'},
     {rel: 'preconnect', href: 'https://cdn.shopify.com'},
-    {rel: 'preconnect', href: 'https://open.spotify.com'},
-    {rel: 'preconnect', href: 'https://embed.music.apple.com'},
-    {rel: 'preconnect', href: 'https://w.soundcloud.com'},
-    {rel: 'icon', type: 'image/png', href: '/OES%20LOGO%20CHAINZ.PNG'},
+    // Player origins are intentionally NOT preconnected: every player is a
+    // tap-to-play facade now, so these connections happen on demand only.
+    {rel: 'icon', type: 'image/png', href: '/favicon.png'},
+    {rel: 'apple-touch-icon', href: '/apple-touch-icon.png'},
   ];
 }
 
@@ -130,7 +131,6 @@ export function Layout({children}: {children?: React.ReactNode}) {
       <body>
         {children}
         <Analytics />
-        <SpeedInsights />
         <ScrollRestoration nonce={nonce} />
         <Scripts nonce={nonce} />
       </body>

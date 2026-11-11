@@ -129,3 +129,14 @@ button,a{-webkit-tap-highlight-color:transparent}
 @media(max-width:980px){.oes-nav{gap:12px}.oes-nav a{font-size:9px;letter-spacing:.1em}.oes-header{padding-inline:18px}.oes-four-grid,.oes-merch-grid{grid-template-columns:repeat(2,1fr)}.oes-hero-grid{grid-template-columns:1fr}.oes-roles{max-width:520px}.oes-world,.oes-building-grid{grid-template-columns:1fr}.oes-core{position:static}.oes-podcast{grid-template-columns:1fr 1fr}}
 @media(max-width:700px){html{scroll-padding-top:76px}.oes-container{width:min(100% - 32px,1180px)}.oes-header{height:72px;gap:10px;padding:8px 14px}.oes-brand img{width:90px;height:52px}.oes-nav{display:none}.oes-pill{padding:11px 13px;font-size:9px;letter-spacing:.12em}.oes-hero{padding-top:66px}.oes-wordmark{font-size:clamp(4rem,17vw,7rem);margin-top:34px}.oes-hero-grid{margin-top:38px;gap:30px}.oes-hero-line{font-size:clamp(1.65rem,7vw,2.5rem)}.oes-ticker{margin-top:52px}.oes-section{padding-block:66px}.oes-section-head{display:block}.oes-section-head>p{margin-top:14px}.oes-player-grid,.oes-video-grid,.oes-podcast{grid-template-columns:1fr}.oes-player iframe{height:420px}.oes-four-grid,.oes-merch-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.oes-card{padding:20px}.oes-service-grid{grid-template-columns:1fr}.oes-three-grid{grid-template-columns:1fr}.oes-core{padding:24px}.oes-pillars{padding:24px}.oes-footer-bottom{flex-direction:column;margin-top:48px}.oes-world-copy{font-size:15px}.oes-hero-art{height:420px;background-position:58% top}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+/* Speed pass 2026-11-10: tap-to-play facades (players load on tap only) */
+.oes-facade{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;height:450px;border:0;border-radius:14px;background:radial-gradient(ellipse 60% 40% at 50% 0%,rgba(245,197,24,.09),transparent 70%),#111;color:#fff;cursor:pointer;font:inherit;padding:24px}
+.oes-soundcloud .oes-facade{height:166px;border-radius:20px}
+.oes-facade-play{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:linear-gradient(100deg,#f5c518,#f97316);color:#050505;font-size:22px;padding-left:4px;flex:0 0 auto}
+.oes-facade-label{font-weight:850;letter-spacing:.06em;text-transform:uppercase}
+.oes-facade-sub{color:rgba(255,255,255,.65);font-size:.9rem}
+.oes-facade-video{height:100%;padding:0;position:absolute;inset:0}
+.oes-facade-video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.oes-facade-video .oes-facade-play{position:relative;z-index:1}
+@media (max-width:700px){.oes-facade{height:420px}.oes-soundcloud .oes-facade{height:420px}}
