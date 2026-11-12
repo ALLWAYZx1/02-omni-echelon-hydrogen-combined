@@ -75,11 +75,11 @@ function Analytics() {
         analyticsWindow.dataLayer?.push(args);
       };
       analyticsWindow.gtag('js', new Date());
-      analyticsWindow.gtag('config', 'G-P5TQMTZZTV');
+      analyticsWindow.gtag('config', 'G-MFZK7TNJ2B');
 
       const script = document.createElement('script');
       script.async = true;
-      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-P5TQMTZZTV';
+      script.src = 'https://www.googletagmanager.com/gtag/js?id=G-MFZK7TNJ2B';
       document.head.appendChild(script);
     };
 
