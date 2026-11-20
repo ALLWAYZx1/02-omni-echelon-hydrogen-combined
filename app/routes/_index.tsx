@@ -99,7 +99,7 @@ export const meta: Route.MetaFunction = () => [
 
 export default function OmniEchelonSounds() {
   return (
-    <div className="oes-shell">
+    <div className="oes-shell oes-cosmic-chaos">
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(albumStructuredData).replace(/</g, '\\u003c')}} />
       <div className="oes-stars" aria-hidden="true" />
       <div className="oes-glow oes-glow-top" aria-hidden="true" />
@@ -110,12 +110,12 @@ export default function OmniEchelonSounds() {
           <img src="/logo-header.webp" alt="Omni Echelon Sounds" width="396" height="264" decoding="async" />
         </a>
         <nav className="oes-nav" aria-label="Main navigation">
-          <a href="#sound">Sound</a>
-          <a href="#services">Work With Me</a>
-          <a href="#transmission">Transmission</a>
+          <a href="#releases">Releases</a>
+          <a href="#sound">The Sound</a>
+          <a href="#transmission">Watch / Listen</a>
+          <a href="#services">Artist Development</a>
           <a href="#merch">Merch</a>
-          <a href="#world">World</a>
-          <a href="#building-dreams">Building Dreams</a>
+          <a href="#contact">Contact</a>
         </nav>
         <a className="oes-pill oes-pill-hot" href="https://www.instagram.com/allwayzinthemixx" target="_blank" rel="noreferrer">DM “LOCK IN”</a>
       </header>
@@ -123,8 +123,10 @@ export default function OmniEchelonSounds() {
       <main id="top">
         <section className="oes-hero">
           <div className="oes-hero-art" aria-hidden="true" />
+          <div className="oes-orbit-system" aria-hidden="true"><span /><span /><span /><i /></div>
           <div className="oes-container oes-hero-inner">
             <div className="oes-live"><span /> SIGNAL LIVE — TRANSMISSION 002</div>
+            <p className="oes-cosmic-kicker">INDEPENDENT LABEL // SOUND WITHOUT GRAVITY</p>
             <h1 className="oes-wordmark"><span>OMNI</span><span>ECHELON</span><span className="oes-outline">SOUNDS</span></h1>
             <div className="oes-hero-grid">
               <div>
@@ -147,10 +149,35 @@ export default function OmniEchelonSounds() {
           </div>
         </section>
 
-        <section className="oes-section oes-container">
-          <div className="oes-section-head">
-            <div><p className="oes-kicker oes-pink">NOW PLAYING</p><h2>EMOTIONS <span className="oes-pink-gradient">IN MOTION</span></h2></div>
-            <p>The album. Seven songs, one motion. Press play and stay in it.</p>
+        <section id="releases" className="oes-section oes-container oes-cosmic-releases">
+          <div className="oes-release-heading">
+            <p className="oes-kicker oes-cyan">LATEST DROP // LABEL ARCHIVE</p>
+            <h2>THE SOUND HAS <span className="oes-spectrum-text">LEFT THE ORBIT.</span></h2>
+            <p>Real releases. Real signals. Enter the catalog and follow the sound wherever it travels.</p>
+          </div>
+          <div className="oes-release-feature">
+            <div className="oes-release-cover" aria-label="Emotions in Motion release artwork treatment">
+              <span className="oes-cover-orbit oes-cover-orbit-one" />
+              <span className="oes-cover-orbit oes-cover-orbit-two" />
+              <span className="oes-cover-core" />
+              <span className="oes-cover-label">OMNI ECHELON SOUNDS // ALLWAYZ</span>
+              <strong>EMOTIONS<br /><i>IN MOTION</i></strong>
+              <small>ENTER THE SOUND</small>
+            </div>
+            <div className="oes-release-info">
+              <p className="oes-kicker oes-magenta">FEATURED RELEASE</p>
+              <h3>EMOTIONS <span className="oes-spectrum-text">IN MOTION</span></h3>
+              <p className="oes-release-artist">ALLWAYZ // OMNI ECHELON SOUNDS</p>
+              <p className="oes-copy">A body of work built around movement, feeling, and cinematic pressure. Step inside the release.</p>
+              <div className="oes-actions">
+                <a className="oes-button oes-button-hot" href="https://embed.music.apple.com/us/album/emotions-in-motion/1895465650" target="_blank" rel="noreferrer">Open on Apple Music ↗</a>
+                <a className="oes-button oes-button-quiet" href="https://open.spotify.com/artist/7lu8CK1gQztFv3rlB0hqsb" target="_blank" rel="noreferrer">Find ALLWAYZ on Spotify ↗</a>
+              </div>
+            </div>
+          </div>
+          <div className="oes-section-head oes-stream-heading">
+            <div><p className="oes-kicker oes-cyan">TUNE IN</p><h2>STREAM THE <span className="oes-spectrum-text">SIGNAL</span></h2></div>
+            <p>Choose your frequency. The players load when you press play.</p>
           </div>
           <div className="oes-player-grid">
             <div className="oes-player"><EmbedFacade label="EMOTIONS IN MOTION" sub="Play on Apple Music" src="https://embed.music.apple.com/us/album/emotions-in-motion/1895465650" title="Emotions in Motion on Apple Music" allow="autoplay *; encrypted-media *; fullscreen *; clipboard-write" /></div>
@@ -159,7 +186,7 @@ export default function OmniEchelonSounds() {
           <div className="oes-player oes-soundcloud"><EmbedFacade label="ALLWAYZ" sub="Play on SoundCloud" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2329824383&color=%23f5c518&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true" title="ALLWAYZ on SoundCloud" allow="autoplay" /></div>
         </section>
 
-        <section id="sound" className="oes-band">
+        <section id="sound" className="oes-band oes-cosmic-sound">
           <div className="oes-container oes-section">
             <p className="oes-kicker">THE SOUND</p>
             <h2>WHAT LIVES IN THIS WORLD</h2>
@@ -214,7 +241,7 @@ export default function OmniEchelonSounds() {
           </div>
         </section>
 
-        <section className="oes-container oes-section oes-podcast">
+        <section className="oes-container oes-section oes-podcast oes-cosmic-watch">
           <div><p className="oes-kicker oes-gold">THE PODCAST</p><h2>SHIFT<br />UNLEASHED</h2><p className="oes-copy">Branding, fashion, music, entrepreneurship, intentional living, real talk from inside the grind, by ALLWAYZintheMIXX.</p><div className="oes-equalizer" aria-hidden="true">{[14,24,10,30,16,26,8,20,12,28,18,9,22,15].map((height)=><b key={height} style={{height}} />)}</div></div>
           <div className="oes-player"><EmbedFacade label="SHIFT UNLEASHED" sub="Play the podcast on Spotify" src="https://open.spotify.com/embed/show/033qOrQMBPcl0YymleZYNE?utm_source=generator" title="Shift Unleashed podcast" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowFullScreen /></div>
         </section>
@@ -251,7 +278,7 @@ export default function OmniEchelonSounds() {
           </div>
         </section>
 
-        <footer id="contact" className="oes-footer">
+        <footer id="contact" className="oes-footer oes-cosmic-footer">
           <div className="oes-container oes-section">
             <p className="oes-kicker">CONTACT</p><h2>CONNECT TO THE VISION.</h2><p className="oes-copy">Keep it direct. Keep it personal. Serious work only.</p>
             <div className="oes-actions">
@@ -260,7 +287,7 @@ export default function OmniEchelonSounds() {
               <a className="oes-button oes-button-quiet" href="https://soundcloud.com/allwayzinthemixx" target="_blank" rel="noreferrer">SoundCloud</a>
               <a className="oes-button oes-button-quiet" href="https://www.youtube.com/@ALLWAYZWORLD" target="_blank" rel="noreferrer">YouTube</a>
             </div>
-            <div className="oes-footer-bottom"><span>© 2026 Omni Echelon Sounds — All Rights Reserved</span><span>An Omni Echelon world • Under the PREZZURE RIZE flag</span></div>
+            <div className="oes-footer-bottom"><span>© 2026 Omni Echelon Sounds — All Rights Reserved</span><span><span className="oes-footer-handle">@omniechelonsounds</span> · An independent label universe</span></div>
           </div>
         </footer>
       </main>
