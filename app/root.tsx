@@ -1,7 +1,7 @@
 import {useEffect} from 'react';
 import type {Route} from './+types/root';
 import {Links, Meta, Outlet, Scripts, ScrollRestoration} from 'react-router';
-import {useNonce} from '@shopify/hydrogen';
+import {useNonce} from '~/lib/nonce';
 import resetStyles from '~/styles/reset.css?url';
 import oesStyles from '~/styles/oes.css?url';
 
