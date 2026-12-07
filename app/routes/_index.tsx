@@ -226,13 +226,13 @@ export default function OmniEchelonSounds() {
         <section id="transmission" className="oes-band oes-transmission">
           <div className="oes-container oes-section">
             <div className="oes-live"><span /> NEW SIGNAL</div>
-            <h2>NEXT MUSIC STAR</h2>
-            <p className="oes-kicker oes-gold">ALLWAYZ • 2026</p>
+            <h2>UNSTOPPABLE</h2>
+            <p className="oes-kicker oes-gold">TONY LONH • 2026</p>
             <div className="oes-lockin oes-feature">
-              <p className="oes-kicker oes-gold">ARTIST FEATURE // ALLWAYZ</p>
-              <h3>THE NEXT CHAPTER STARTS HERE.</h3>
-              <p>A new stage. A new signal. Discover ALLWAYZ on Next Music Star 2026, watch the performances and show your support.</p>
-              <a className="oes-button oes-button-hot" href="https://thenextmusicstar.com/2026/allwayz" target="_blank" rel="noreferrer">Visit ALLWAYZ on Next Music Star →</a>
+              <p className="oes-kicker oes-gold">UNSTOPPABLE PROJECT // TONY LONH</p>
+              <h3>I JUST KEPT MOVING.</h3>
+              <p>Running on pure instinct in my early days of life I wasn’t aware of the hardships and speed bumps I just kept moving. Now that story is in the running for Rolling Stone and $20,000. Public voting begins December 14, 2026 at 10:00 AM PST.</p>
+              <a className="oes-button oes-button-hot" href="https://unstoppable-project.org/2026/tony-668a" target="_blank" rel="noreferrer">Vote for Tony Lonh →</a>
             </div>
             <div className="oes-video-grid">
               <div><p className="oes-kicker">BIGGER THAN LIFE — OFFICIAL VIDEO</p><div className="oes-video"><VideoFacade id="5Bb81O1u2o0" title="Bigger Than Life" /></div></div>
