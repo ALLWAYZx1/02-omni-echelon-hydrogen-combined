@@ -74,12 +74,49 @@ const SERVICES = [
   {num: '04', title: 'SOUND IDENTITY', body: 'So you don’t sound like everybody else. Sound like YOU, a signature, not a copy.', tone: 'violet'},
 ];
 
+// Merch images are resolved at request time from each live WRA product
+// page's og:image. Hardcoded Shopify CDN file URLs rot: when Printful /
+// Shopify regenerates product media the old files are deleted and the
+// cards render black (all four hardcoded URLs 404'd on 2026-12-16).
+// The product page always points at the current variant image, so the
+// cards self-heal. Any failure falls back to a local image, never black.
 const MERCH = [
-  {name: 'Celestial Flame Unisex Champion Graphic Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-champion-powerblend-hoodie-black-front-6adeabbdf3042.jpg?v=1792977891&width=640', href: 'https://weriseabove.life/products/celestial-flame-unisex-champion-graphic-hoodie-1'},
-  {name: 'Lucky Energy x WRA World Domination Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-heavy-blend-hoodie-black-front-6adeae2dd989d.jpg?v=1792978525&width=640', href: 'https://weriseabove.life/products/lucky-energy-x-wra-world-domination-hoodie-1'},
-  {name: 'ALLWAYZ NEVER SETTLE™ | Cosmic Rebellion Hoodie', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/all-over-print-unisex-cotton-hoodie-white-front-6adea6398511c.jpg?v=1792976499&width=640', href: 'https://weriseabove.life/products/allwayz-never-settle™-cosmic-rebellion-hoodie'},
-  {name: 'Darkest Nights Crew Sweatshirt | Graphic Streetwear', image: 'https://cdn.shopify.com/s/files/1/1002/6896/6179/files/unisex-premium-sweatshirt-black-back-6adec3a6e8b1e.jpg?v=1792983988&width=640', href: 'https://weriseabove.life/products/darkest-nights-crew-sweatshirt-graphic-streetwear'},
+  {name: 'Celestial Flame Unisex Champion Graphic Hoodie', href: 'https://weriseabove.life/products/celestial-flame-unisex-champion-graphic-hoodie-1'},
+  {name: 'Lucky Energy x WRA World Domination Hoodie', href: 'https://weriseabove.life/products/lucky-energy-x-wra-world-domination-hoodie-1'},
+  {name: 'ALLWAYZ NEVER SETTLE™ | Cosmic Rebellion Hoodie', href: 'https://weriseabove.life/products/allwayz-never-settle™-cosmic-rebellion-hoodie'},
+  {name: 'Darkest Nights Crew Sweatshirt | Graphic Streetwear', href: 'https://weriseabove.life/products/darkest-nights-crew-sweatshirt-graphic-streetwear'},
 ];
+
+const MERCH_FALLBACK_IMAGE = '/OESHERO.webp';
+
+async function resolveMerchImage(href: string): Promise<string> {
+  try {
+    const response = await fetch(href, {
+      headers: {accept: 'text/html'},
+      signal: AbortSignal.timeout(4000),
+    });
+    if (!response.ok) return MERCH_FALLBACK_IMAGE;
+    const html = await response.text();
+    const match =
+      html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) ??
+      html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i);
+    if (!match) return MERCH_FALLBACK_IMAGE;
+    const image = match[1].replace(/&amp;/g, '&');
+    if (!image.startsWith('https://cdn.shopify.com/')) return image;
+    const url = new URL(image);
+    url.searchParams.set('width', '640');
+    return url.toString();
+  } catch {
+    return MERCH_FALLBACK_IMAGE;
+  }
+}
+
+export async function loader() {
+  const merch = await Promise.all(
+    MERCH.map(async (item) => ({...item, image: await resolveMerchImage(item.href)})),
+  );
+  return {merch};
+}
 
 export const meta: Route.MetaFunction = () => [
   {title: 'Omni Echelon Sounds | The Signal'},
@@ -97,7 +134,8 @@ export const meta: Route.MetaFunction = () => [
   {name: 'twitter:image', content: 'https://omniechelonsounds.com/OESHERO.webp'},
 ];
 
-export default function OmniEchelonSounds() {
+export default function OmniEchelonSounds({loaderData}: Route.ComponentProps) {
+  const merch = loaderData?.merch ?? MERCH.map((item) => ({...item, image: MERCH_FALLBACK_IMAGE}));
   return (
     <div className="oes-shell oes-cosmic-chaos">
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(albumStructuredData).replace(/</g, '\\u003c')}} />
@@ -252,7 +290,7 @@ export default function OmniEchelonSounds() {
             <h2>WE RISE ABOVE <span className="oes-gold-gradient">COLLECTION</span></h2>
             <p className="oes-copy oes-section-copy">Forged under pressure, built to endure. Each piece embodies resilience, for those who rise above the noise and move with quiet intention.</p>
             <div className="oes-merch-grid">
-              {MERCH.map((item) => <a className="oes-merch" key={item.name} href={item.href} target="_blank" rel="noreferrer"><div><img src={item.image} alt={item.name} loading="lazy" /></div><p>{item.name}</p></a>)}
+              {merch.map((item) => <a className="oes-merch" key={item.name} href={item.href} target="_blank" rel="noreferrer"><div><img src={item.image} alt={item.name} loading="lazy" onError={(event) => { if (!event.currentTarget.src.endsWith(MERCH_FALLBACK_IMAGE)) event.currentTarget.src = MERCH_FALLBACK_IMAGE; }} /></div><p>{item.name}</p></a>)}
             </div>
             <a className="oes-button oes-button-quiet" href="https://weriseabove.life/collections/all" target="_blank" rel="noreferrer">Shop the Full Collection →</a>
           </div>
@@ -294,3 +332,4 @@ export default function OmniEchelonSounds() {
     </div>
   );
 }
+
