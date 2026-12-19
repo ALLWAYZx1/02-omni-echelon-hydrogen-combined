@@ -37,7 +37,10 @@ async function serveAsset(request, response) {
     return false;
   }
 
-  const filePath = resolve(clientRoot, `.${pathname}`);
+  // Browsers request /favicon.ico by default; serve the existing
+  // favicon.png bytes instead of falling through to a router 404.
+  const assetPath = pathname === '/favicon.ico' ? '/favicon.png' : pathname;
+  const filePath = resolve(clientRoot, `.${assetPath}`);
   if (filePath !== clientRoot && !filePath.startsWith(clientRoot + sep)) return false;
 
   try {
