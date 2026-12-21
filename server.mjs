@@ -16,7 +16,9 @@ const contentTypes = {
   '.json': 'application/json; charset=utf-8',
   '.png': 'image/png',
   '.svg': 'image/svg+xml',
+  '.txt': 'text/plain; charset=utf-8',
   '.webp': 'image/webp',
+  '.xml': 'application/xml; charset=utf-8',
   '.woff': 'font/woff',
   '.woff2': 'font/woff2',
 };
@@ -47,7 +49,7 @@ async function serveAsset(request, response) {
     const info = await stat(filePath);
     if (!info.isFile()) return false;
     response.statusCode = 200;
-    response.setHeader('Content-Type', contentTypes[extname(filePath)] || 'application/octet-stream');
+    response.setHeader('Content-Type', contentTypes[extname(filePath).toLowerCase()] || 'application/octet-stream');
     response.setHeader('Content-Length', info.size);
     response.setHeader(
       'Cache-Control',
@@ -67,8 +69,22 @@ async function serveAsset(request, response) {
   }
 }
 
+// Site pass 2026-12-20: HTML shipped CSP only. Add the standard
+// hardening headers on every response (static + SSR). No preload /
+// includeSubDomains on HSTS until ALLWAYZ rules on subdomains.
+function setSecurityHeaders(response) {
+  response.setHeader('Strict-Transport-Security', 'max-age=31536000');
+  response.setHeader('X-Content-Type-Options', 'nosniff');
+  response.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+  response.setHeader(
+    'Permissions-Policy',
+    'camera=(), microphone=(), geolocation=()',
+  );
+}
+
 const port = Number(process.env.PORT || 3000);
 const server = createServer(async (request, response) => {
+  setSecurityHeaders(response);
   if (await serveAsset(request, response)) return;
   handleRequest(request, response);
 });

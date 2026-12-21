@@ -1,1 +1,3 @@
-VXNlci1hZ2VudDogKgpBbGxvdzogLwpTaXRlbWFwOiBodHRwczovL29tbmllY2hlbG9uc291bmRzLmNvbS9zaXRlbWFwLnhtbAo=
+User-agent: *
+Allow: /
+Sitemap: https://omniechelonsounds.com/sitemap.xml
