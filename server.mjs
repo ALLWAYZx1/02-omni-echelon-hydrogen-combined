@@ -1,6 +1,7 @@
 import {createServer} from 'node:http';
 import {createReadStream} from 'node:fs';
-import {stat} from 'node:fs/promises';
+import {readdir, stat} from 'node:fs/promises';
+import {existsSync} from 'node:fs';
 import {extname, resolve, sep} from 'node:path';
 import {createRequestListener} from '@react-router/node';
 import {RouterContextProvider} from 'react-router';
@@ -23,8 +24,25 @@ const contentTypes = {
   '.woff2': 'font/woff2',
 };
 
+// The Vercel preset (react-router.config.ts) emits the SSR bundle under
+// dist/server/<bundle-id>/index.js instead of dist/server/index.js.
+// Resolve either layout so this Node server keeps working as the
+// Render/Railway rollback for both preset and non-preset builds.
+async function resolveServerBuild() {
+  if (existsSync(resolve('dist/server/index.js'))) {
+    return import('./dist/server/index.js');
+  }
+  const entries = await readdir(resolve('dist/server'), {withFileTypes: true});
+  for (const entry of entries) {
+    if (entry.isDirectory() && existsSync(resolve('dist/server', entry.name, 'index.js'))) {
+      return import(`./dist/server/${entry.name}/index.js`);
+    }
+  }
+  throw new Error('No React Router server build found under dist/server');
+}
+
 const handleRequest = createRequestListener({
-  build: () => import('./dist/server/index.js'),
+  build: resolveServerBuild,
   mode: process.env.NODE_ENV,
   getLoadContext: () => new RouterContextProvider(),
 });
