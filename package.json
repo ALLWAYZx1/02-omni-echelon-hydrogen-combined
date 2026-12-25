@@ -44,7 +44,8 @@
     "lint": "eslint --no-error-on-unmatched-pattern .",
     "preview": "react-router build && vite preview --port 3101",
     "start": "node server.mjs",
-    "typecheck": "react-router typegen && tsc --noEmit"
+    "typecheck": "react-router typegen && tsc --noEmit",
+    "test": "node --test tests/*.test.mjs"
   },
   "sideEffects": false,
   "type": "module",

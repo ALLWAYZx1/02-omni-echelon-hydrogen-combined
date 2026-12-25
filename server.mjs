@@ -1,5 +1,5 @@
 import {createServer} from 'node:http';
-import {createReadStream} from 'node:fs';
+import {streamStaticAsset} from './app/lib/stream-static-asset.server.mjs';
 import {readdir, stat} from 'node:fs/promises';
 import {existsSync} from 'node:fs';
 import {extname, resolve, sep} from 'node:path';
@@ -80,7 +80,7 @@ async function serveAsset(request, response) {
           : 'public, max-age=3600',
     );
     if (request.method === 'HEAD') response.end();
-    else createReadStream(filePath).pipe(response);
+    else await streamStaticAsset(filePath, response);
     return true;
   } catch {
     return false;
