@@ -10,11 +10,11 @@ The dependency lockfile is based on the verified VOX Chain lockfile at 9b0e9144,
 
 ## Runtime baseline
 
-- Shopify Hydrogen 2026.4.8 (range ~2026.4.0)
-- React / React DOM 18.3.1
-- React Router 7.18.5
-- Vite 7.x
-- Node.js 22 or 24
+- Shopify Hydrogen: ^2026.10.3
+- React / React DOM: 19.3.1 / 19.3.1
+- React Router / React Router DOM: 8.5.5 / undefined
+- Vite: ^8.4.2
+- Node.js: 22 (GitHub Actions CI)
 - No Shopify Storefront API or Admin API binding
 - No shop ID, checkout domain, store token, or store credentials
 
@@ -55,9 +55,17 @@ npm run preview
 
 The Hydrogen preset may note that standard Shopify commerce routes are absent. This is intentional: no product, cart, checkout, or customer-account surface is exposed.
 
-## Production safety
+## Production deployment
 
-The existing Next.js deployment remains the production source of truth until SOUNDWAVE approves merge, deployment, and DNS/cutover. No production deployment automation or credentials are included.
+- Production host: Vercel project `omni-echelon-hydrogen`.
+- Production domain: https://omniechelonsounds.com
+- Production branch: `main`.
+- The connected Vercel project currently has a READY production deployment on the same commit as this repository's `main`.
+- The old Render mirror returns HTTP 404 and is not the production route.
+- The original Next.js Vercel project remains a legacy duplicate; the Hydrogen project currently owns the production domain.
+- Vercel's Git integration handles production deployments. This repository has no separate deployment workflow and no Vercel credential is committed.
+
+Merges to `main` are production-release events. Review and approve them before merging.
 
 ## Combined app on Vercel
 
