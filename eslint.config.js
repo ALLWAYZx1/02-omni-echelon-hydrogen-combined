@@ -21,7 +21,8 @@ const compat = new FlatCompat({
 
 const babelOptions = {
   babelOptions: {
-    presets: [['@babel/preset-typescript', {isTSX: true, allExtensions: true}]],
+    presets: ['@babel/preset-typescript'],
+    plugins: ['@babel/plugin-syntax-jsx'],
   },
   requireConfigFile: false,
 };
